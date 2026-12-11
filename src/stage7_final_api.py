@@ -1,5 +1,6 @@
 """Loopback Stage7 API, stdlib HTTP; no new dependencies or automatic experiments."""
 import argparse
+import gc
 from email import policy
 from email.parser import BytesParser
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
@@ -8,6 +9,7 @@ import multiprocessing as mp
 import os
 from pathlib import Path
 import re
+import sys
 import threading
 import time
 from urllib.parse import urlsplit
@@ -16,6 +18,42 @@ from src.stage7_service import Service,APIError
 ROOT=Path(__file__).resolve().parents[1]
 PREFIX='/api/v1/sudoku'
 MAX_BODY=20*1024**2+65536
+MiB = 1024**2
+GiB = 1024**3
+MACOS_RECOGNITION_MINIMUM = 1536 * MiB
+MACOS_RECOGNITION_RESERVE = 768 * MiB
+
+if sys.platform == 'darwin':
+    import ctypes
+
+    _libsystem = ctypes.CDLL(None)
+    _sysctlbyname = _libsystem.sysctlbyname
+    _sysctlbyname.argtypes = (
+        ctypes.c_char_p, ctypes.c_void_p, ctypes.POINTER(ctypes.c_size_t),
+        ctypes.c_void_p, ctypes.c_size_t,
+    )
+    _sysctlbyname.restype = ctypes.c_int
+    _malloc_pressure_relief = _libsystem.malloc_zone_pressure_relief
+    _malloc_pressure_relief.argtypes = (ctypes.c_void_p, ctypes.c_size_t)
+    _malloc_pressure_relief.restype = ctypes.c_size_t
+
+
+def macos_memory_pressure():
+    # Read the kernel pressure level without starting a subprocess.
+    if sys.platform != 'darwin':
+        return None
+    level = ctypes.c_int()
+    size = ctypes.c_size_t(ctypes.sizeof(level))
+    if _sysctlbyname(b'kern.memorystatus_vm_pressure_level', ctypes.byref(level),
+                     ctypes.byref(size), None, 0) != 0 or size.value != ctypes.sizeof(level):
+        return None
+    return {1: 'normal', 2: 'warning', 4: 'critical'}.get(level.value)
+
+def release_unused_allocations():
+    if sys.platform == 'darwin':
+        # Reclaim free blocks in this process only. Live model allocations stay resident.
+        _malloc_pressure_relief(None, 0)
+
 
 def _recognition_worker(connection):
     from src.final_recognition_selection import pipeline as selected_pipeline
@@ -24,17 +62,24 @@ def _recognition_worker(connection):
     while True:
         try:data=connection.recv_bytes()
         except EOFError:break
-        try:connection.send(('ok',recognize_compatible(pipeline,data)))
-        except ImageInputError as ex:connection.send(('input_error',{'code':ex.code,'message':str(ex)}))
-        except (ValueError,OSError,SyntaxError):connection.send(('input_error',{'code':'image_processing_error','message':'The image was decoded but could not be processed safely. Try a clear, complete grid photo.'}))
+        try:
+            reply = ('ok', recognize_compatible(pipeline, data))
+        except ImageInputError as ex:
+            reply = ('input_error', {'code': ex.code, 'message': str(ex)})
+        except (ValueError, OSError, SyntaxError):
+            reply = ('input_error', {'code': 'image_processing_error',
+                                    'message': 'The image was decoded but could not be processed safely. Try a clear, complete grid photo.'})
         except Exception:
             import traceback
-            traceback.print_exc();connection.send(('internal_error',None))
+            traceback.print_exc()
+            reply = ('internal_error', None)
         finally:
-            # Keep pipeline/models, not the previous uploaded byte buffer.
             del data
-            import gc
             gc.collect()
+            release_unused_allocations()
+        connection.send(reply)
+        del reply
+
 
 class PersistentRecognition:
     """One worker retains models. Timeout/memory failure kills only its own worker."""
@@ -51,29 +96,73 @@ class PersistentRecognition:
         finally:self._inflight.release()
     def _call(self,data):
         from src import svm_memory_benchmark as safety
-        GiB=1024**3;sample=safety.system_sample()
-        if sample['available_bytes']<3*GiB or (sample['commit_ratio'] or 0)>=.85:
+        sample = safety.system_sample()
+        pressure = macos_memory_pressure()
+        use_macos_limits = pressure is not None
+        minimum, reserve = ((MACOS_RECOGNITION_MINIMUM, MACOS_RECOGNITION_RESERVE)
+                            if use_macos_limits else (3 * GiB, 2 * GiB))
+        initial_available = sample['available_bytes']
+        resident = self.process is not None and self.process.is_alive()
+        if (initial_available < minimum or pressure in ('warning', 'critical')
+                or (sample['commit_ratio'] or 0) >= .85):
             from src import versioned_json as records
             records.write(ROOT/'artifacts/stage7-runtime-v1/resources'/('preflight-'+str(time.time_ns())+'.json'),
-               {'event':'preflight_rejected','available_bytes':sample['available_bytes'],'commit_ratio':sample['commit_ratio'],
-                'required_available_bytes':3*GiB,'reserve_bytes':2*GiB,'worker_cap_bytes':2*GiB,
-                'commit_limit':.85,'resident_worker':bool(self.process and self.process.is_alive())})
-            raise APIError('resource_busy',f"Not enough safe memory for recognition ({sample['available_bytes']/GiB:.2f} GiB free; 3.00 GiB required; Commit {sample['commit_ratio'] if sample['commit_ratio'] is not None else 'unavailable'}). Close unused applications or duplicate servers, wait, then retry. Your saved results are preserved.",503)
-        if self.process is None or not self.process.is_alive():
+               {'event':'preflight_rejected','available_bytes':initial_available,'commit_ratio':sample['commit_ratio'],
+                'required_available_bytes':minimum,'reserve_bytes':reserve,'worker_cap_bytes':2*GiB,
+                'commit_limit':.85,'resident_worker':resident,'macos_pressure':pressure})
+            message = (f'Not enough safe memory for recognition ({initial_available/GiB:.2f} GiB available; '
+                       f'{minimum/GiB:.2f} GiB required')
+            if pressure is not None:
+                message += f'; macOS memory pressure: {pressure}'
+            if sample['commit_ratio'] is not None:
+                message += f"; Commit: {sample['commit_ratio']:.0%}"
+            raise APIError('resource_busy', message + '). Wait for memory to recover and retry. '
+                           'Your saved results are preserved.', 503)
+        if not resident:
             self.close();ctx=mp.get_context('spawn');self.connection,child=ctx.Pipe()
             self.process=ctx.Process(target=_recognition_worker,args=(child,),daemon=True);self.process.start();child.close()
             self.worker_starts+=1
-        start=time.perf_counter();gate=safety.Safety(min(2*GiB,sample['available_bytes']-2*GiB),2*GiB,60)
-        peak_rss=peak_private=0;min_free=sample['available_bytes'];max_commit=sample['commit_ratio'] or 0.
+        start = time.perf_counter()
+        peak_rss = peak_private = 0
+        min_free = initial_available
+        max_commit = sample['commit_ratio'] or 0.
+        peak_pressure = pressure
+        warning_since = None
         try:
+            if resident and use_macos_limits:
+                peak_rss, peak_private, missing = safety.process_sample(self.process.pid)
+                if missing:
+                    raise APIError('resource_limit', 'Worker memory could not be sampled. Retry the upload.', 503)
+            # Available memory already excludes the warm worker's resident models.
+            cap = min(2 * GiB, max(peak_rss, peak_private) + initial_available - reserve)
+            gate = safety.Safety(cap, reserve, 60)
             self.connection.send_bytes(data)
             while not self.connection.poll(.05):
                 if not self.process.is_alive():raise APIError('recognition_failed','Recognition worker stopped',500)
                 rss,private,missing=safety.process_sample(self.process.pid);sample=safety.system_sample()
                 peak_rss=max(peak_rss,rss);peak_private=max(peak_private,private)
                 min_free=min(min_free,sample['available_bytes']);max_commit=max(max_commit,sample['commit_ratio'] or 0.)
-                reason='memory_sampling_incomplete' if missing else gate.reason(time.perf_counter()-start,rss,private,sample)
-                if reason:raise APIError('recognition_timeout' if reason=='wall_time_limit' else 'resource_limit','Recognition stopped at safe runtime/resource limit',504 if reason=='wall_time_limit' else 503)
+                elapsed = time.perf_counter() - start
+                reason = 'memory_sampling_incomplete' if missing else gate.reason(elapsed, rss, private, sample)
+                if use_macos_limits:
+                    pressure = macos_memory_pressure()
+                    if pressure == 'critical' or pressure is None:
+                        reason = reason or 'macos_memory_pressure'
+                    elif pressure == 'warning':
+                        peak_pressure = 'warning'
+                        if warning_since is None:
+                            warning_since = elapsed
+                        if elapsed - warning_since >= 2:
+                            reason = reason or 'macos_memory_pressure'
+                    else:
+                        warning_since = None
+                if reason:
+                    print('Recognition stopped:', reason, flush=True)
+                    timed_out = reason == 'wall_time_limit'
+                    raise APIError('recognition_timeout' if timed_out else 'resource_limit',
+                                   'Recognition stopped at its time limit. Retry the upload.' if timed_out else
+                                   'Recognition stopped to protect available memory. Wait for memory to recover and retry.',
+                                   504 if timed_out else 503)
             kind,result=self.connection.recv()
             if kind=='input_error':
                 error=result if isinstance(result,dict) else {}
@@ -84,9 +173,11 @@ class PersistentRecognition:
                'worker_pid':self.process.pid,'worker_starts_in_server':self.worker_starts,
                'sampled_worker_peak_RSS_bytes':max(peak_rss,rss),'sampled_worker_peak_private_bytes':max(peak_private,private),
                'min_system_free_bytes':min_free,'max_system_commit_ratio':max_commit,'sample_interval_seconds':.05,
+               'initial_system_available_bytes':initial_available,'required_available_bytes':minimum,
+               'system_reserve_bytes':reserve,'worker_cap_bytes':cap,'peak_macos_pressure':peak_pressure,
                'scope':'recognition worker tree only; excludes frontend/browser/HTTP parent; sampled, not exact allocation peak'}
             return result
-        except (EOFError,BrokenPipeError,OSError):
+        except (EOFError, OSError, safety.psutil.NoSuchProcess):
             self.close();raise APIError('recognition_failed','Worker connection closed; retry the upload',500)
         except APIError as ex:
             if ex.code!='invalid_image':self.close()
@@ -166,7 +257,14 @@ def handler(service,origin=None):
                 if length>MAX_BODY:raise APIError('upload_limit','Request exceeds20MiB plus multipart overhead',413)
                 body=self.rfile.read(length)
                 if len(body)!=length:raise APIError('incomplete_request','Incomplete body',400)
-                result=dispatch(service,urlsplit(self.path).path,self.headers.get('Content-Type',''),body);self._json(200,result)
+                path = urlsplit(self.path).path
+                try:
+                    result = dispatch(service, path, self.headers.get('Content-Type', ''), body)
+                finally:
+                    del body
+                    if path == PREFIX + '/recognize':
+                        release_unused_allocations()
+                self._json(200, result)
             except APIError as ex:self._json(ex.status,{'error':{'code':ex.code,'message':str(ex)}})
             except (TimeoutError,ConnectionError):self.close_connection=True
             except Exception:
