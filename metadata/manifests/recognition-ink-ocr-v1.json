@@ -1,0 +1,127 @@
+{
+  "approval": "owner accepted recognition with mandatory full-board user confirmation;2026-12-08",
+  "architecture_version": "recognition-ink-ocr-v1",
+  "evidence": {
+    "artifacts/ink-ocr-candidate-v1/candidate.json": "d4779cc214c9f79bf347b53f248334e397d8050af3954d7a16e3a7c82ddc767f",
+    "artifacts/ink-ocr-candidate-v1/protected/completion.json": "3e8aa45dadc9ad4812922449a302ed7490c3af2ca19b73440082fefb0d534d54",
+    "artifacts/ink-ocr-candidate-v1/protected/report.json": "1f3d3d3d813842bde99a9eab9e213dfbfb3eae1d2861f150ef11abc75913b136",
+    "artifacts/ink-ocr-candidate-v1/timing/completion.json": "c0e63584cb9ad3863e40c98c5e38edef30d3eb917a82fe06ab76a7e7020f08c4",
+    "artifacts/ink-ocr-candidate-v1/timing/report.json": "be7f3dcda0e53322d527fbc3045d0d3da2897b6e604e7722f09d18348a64b884",
+    "artifacts/ink-ocr-final-review-20261208/audit.json": "bfc202448de8c3670f42d5b7829bba2727befc4363c00271d2982c7e742182b4",
+    "docs/ink-ocr-final-protection-and-timing-review.md": "21e236e25048ad6f05577ecee5c214d666aacc93c77dd559fc8ea880f5674e89"
+  },
+  "hash_format": "json-string-keys-v2",
+  "legacy_hash_compatibility": {
+    "legacy": "legacy-v1",
+    "timing": "legacy-timing-integer-keys-v1",
+    "v2": "json-string-keys-v2"
+  },
+  "models": {
+    "ocr_sha256": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8",
+    "svm_sha256": "90df9a6eb3b65c1a057df961e4a7706f655f35657f6940d528c748a2efc9464b"
+  },
+  "payload_sha256": "93124f99a2368738f1d44426d330d5be7ca03aa821e361853c7267a1f4eaa50e",
+  "performance": {
+    "real_errors": 6,
+    "real_exact": [
+      14,
+      18
+    ],
+    "synthetic_errors": 73,
+    "synthetic_exact": [
+      657,
+      684
+    ],
+    "validation_exact": [
+      1200,
+      1200
+    ],
+    "warm_median_ms": 133.4483500031638,
+    "warm_p95_ms": 248.87038999440796
+  },
+  "policy": {
+    "architecture": "recognition-ink-ocr-v1",
+    "blank": {
+      "central_inset": 3,
+      "drop": 30,
+      "min_area": 3,
+      "p95_method": "linear"
+    },
+    "centering": false,
+    "crop_inset_px": 4,
+    "crop_policy": "inner-cell-crop-v2",
+    "detector_config": {
+      "ambiguity_gap": 0.08,
+      "crossing_support": 0.6,
+      "line_occupancy": 0.45,
+      "max_area_fraction": 0.95,
+      "max_candidates": 32,
+      "max_line_residual": 4.0,
+      "max_side": 1536,
+      "min_area_fraction": 0.03,
+      "min_side": 90
+    },
+    "detector_version": "opencv-grid-baseline-v1",
+    "easyocr": {
+      "allowlist": "123456789",
+      "batch_size": 1,
+      "decoder": "greedy",
+      "detector": false,
+      "download_enabled": false,
+      "input": "shared_saved_automatic_geometry_raw_gray42_A",
+      "workers": 0
+    },
+    "gray_shape": [
+      42,
+      42
+    ],
+    "low_margin_nonblank_per_board": 5,
+    "margin_tie": "row-major",
+    "new_conflict": "reject",
+    "ocr_arm": "raw_A",
+    "replacement": "only_blank_with_ink_and_valid_single_digit",
+    "review": "original_ink_ocr_unresolved_evidence_plus_remaining_conflicts",
+    "routing": [
+      "blank_with_ink",
+      "low_margin_rank",
+      "sudoku_conflict"
+    ],
+    "score_calibration": false,
+    "svm": "svm-256-C1",
+    "svm_arm": "B",
+    "threads": 2,
+    "user_confirmation": "all81_required_before_solving"
+  },
+  "schema_name": "sudoku-recognition-architecture",
+  "schema_version": 1,
+  "scientific_limits": [
+    "development_only_not_final_Test",
+    "real18photos_only6independent_puzzles",
+    "real14_of18_exact_6errors",
+    "synthetic73errors_2individually_unflagged_but_boards_flagged",
+    "cell_flags_do_not_certify_other_cells",
+    "grid_curvature_and_border_contamination_remain"
+  ],
+  "sources": {
+    "src/benchmark_recognition.py": "f26fa9b763b66f298923091e4b29630270dbc816f3530fa011427046c72e4b4c",
+    "src/diagnostic_preprocessing.py": "876b37f70233ca54484ce77e12d22fb392ef96184530b0ed7fca9591336830af",
+    "src/geometry.py": "ef806ef88e4aff8a7b57ef5d3580d7de329beb0dc86b959849b9cd25f17f3020",
+    "src/grid_detection.py": "6302f8387e2d91b13df133342367ff69488153d900a9277ade6a4dd8722f34f4",
+    "src/ink_ocr_candidate.py": "38fd2dec59f81015d7e79e3466ca45aed55464fd262d4b33659f61e25f30cf5b",
+    "src/ocr_improvement_experiments.py": "f2a00cfda360d4fff23d4083ffb5e6fbd8103bdcb7b345f6dde2d03981574ded",
+    "src/recognition_crops.py": "307007c54caa84b186e37e7f446c08b077a2e5eaafc528e3966e13f5d1e42a8f",
+    "src/recognition_runtime.py": "4319913e623b8dd095ecc14a704658629de40d34c70e08fb031d3fe318a12593",
+    "src/stage5d_evaluation.py": "44667f55cf635a4940017aa5f68676727dccc94464d59b993422ac10355178a7",
+    "src/versioned_json.py": "23284d422bdceb73b49eb11dda80a4949ab38a7332030ea1476609d63a39202d"
+  },
+  "versions": {
+    "easyocr": "1.7.2",
+    "numpy": "2.4.6",
+    "opencv-python-headless": "4.13.0.92",
+    "pillow": "10.4.0",
+    "psutil": "7.0.0",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.7.2",
+    "torch": "2.9.1+cpu"
+  }
+}

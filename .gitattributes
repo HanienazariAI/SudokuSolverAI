@@ -1,0 +1,3 @@
+# Historical runs pin exact source/manifest bytes. Never rewrite their line endings.
+# This controls repository checkout behavior; it does not change global Git settings.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

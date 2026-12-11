@@ -1,0 +1,1203 @@
+{
+  "font_root_convention": "%TEMP%/sudoku-font-audit/stage5d1/<font_id>/",
+  "fonts": [
+    {
+      "axes": [
+        {
+          "default": 400.0,
+          "max": 700.0,
+          "min": 200.0,
+          "name": "Weight",
+          "tag": "wght"
+        }
+      ],
+      "commit": "83c62e30d87daa70216dab6b984d00d20d96d585",
+      "family": "Oswald",
+      "filename": "Oswald[wght].ttf",
+      "files": {
+        "OFL.txt": {
+          "bytes": 4483,
+          "sha256": "0fd731a904b729a4e02eaf5e8ebd06783edd9abe400e8882760160230675b652",
+          "url": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/oswald/OFL.txt"
+        },
+        "Oswald[wght].ttf": {
+          "bytes": 172088,
+          "sha256": "5b38c246e255a12f5712d640d56bcced0472466fc68983d2d0410ec0457c2817",
+          "url": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/oswald/Oswald%5Bwght%5D.ttf"
+        }
+      },
+      "font_id": "oswald",
+      "glyphs": {
+        "1": "one",
+        "2": "two",
+        "3": "three",
+        "4": "four",
+        "5": "five",
+        "6": "six",
+        "7": "seven",
+        "8": "eight",
+        "9": "nine"
+      },
+      "license": "SIL OFL 1.1",
+      "license_file": "OFL.txt",
+      "name_table": {
+        "0": "Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)",
+        "1": "Oswald",
+        "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+        "14": "https://scripts.sil.org/OFL",
+        "16": null,
+        "17": null,
+        "2": "Regular",
+        "5": "Version 4.103;gftools[0.9.33.dev8+g029e19f]"
+      },
+      "official_repository": "https://github.com/google/fonts",
+      "pillow_boxes": {
+        "24": {
+          "1": {
+            "advance": 9.0,
+            "bbox": [
+              0,
+              9,
+              9,
+              29
+            ],
+            "height": 20,
+            "width": 9
+          },
+          "2": {
+            "advance": 11.0,
+            "bbox": [
+              0,
+              9,
+              11,
+              29
+            ],
+            "height": 20,
+            "width": 11
+          },
+          "3": {
+            "advance": 11.0,
+            "bbox": [
+              0,
+              9,
+              11,
+              30
+            ],
+            "height": 21,
+            "width": 11
+          },
+          "4": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              29
+            ],
+            "height": 20,
+            "width": 12
+          },
+          "5": {
+            "advance": 11.0,
+            "bbox": [
+              0,
+              9,
+              11,
+              30
+            ],
+            "height": 21,
+            "width": 11
+          },
+          "6": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              30
+            ],
+            "height": 21,
+            "width": 12
+          },
+          "7": {
+            "advance": 9.0,
+            "bbox": [
+              0,
+              9,
+              9,
+              29
+            ],
+            "height": 20,
+            "width": 9
+          },
+          "8": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              30
+            ],
+            "height": 21,
+            "width": 12
+          },
+          "9": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              30
+            ],
+            "height": 21,
+            "width": 12
+          }
+        },
+        "28": {
+          "1": {
+            "advance": 11.0,
+            "bbox": [
+              0,
+              11,
+              11,
+              34
+            ],
+            "height": 23,
+            "width": 11
+          },
+          "2": {
+            "advance": 13.0,
+            "bbox": [
+              0,
+              11,
+              13,
+              34
+            ],
+            "height": 23,
+            "width": 13
+          },
+          "3": {
+            "advance": 13.0,
+            "bbox": [
+              0,
+              11,
+              13,
+              35
+            ],
+            "height": 24,
+            "width": 13
+          },
+          "4": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              34
+            ],
+            "height": 23,
+            "width": 14
+          },
+          "5": {
+            "advance": 13.0,
+            "bbox": [
+              0,
+              11,
+              13,
+              35
+            ],
+            "height": 24,
+            "width": 13
+          },
+          "6": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              35
+            ],
+            "height": 24,
+            "width": 14
+          },
+          "7": {
+            "advance": 11.0,
+            "bbox": [
+              0,
+              11,
+              11,
+              34
+            ],
+            "height": 23,
+            "width": 11
+          },
+          "8": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              35
+            ],
+            "height": 24,
+            "width": 14
+          },
+          "9": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              35
+            ],
+            "height": 24,
+            "width": 14
+          }
+        },
+        "32": {
+          "1": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              13,
+              12,
+              39
+            ],
+            "height": 26,
+            "width": 12
+          },
+          "2": {
+            "advance": 15.0,
+            "bbox": [
+              0,
+              12,
+              15,
+              39
+            ],
+            "height": 27,
+            "width": 15
+          },
+          "3": {
+            "advance": 15.0,
+            "bbox": [
+              0,
+              12,
+              15,
+              40
+            ],
+            "height": 28,
+            "width": 15
+          },
+          "4": {
+            "advance": 15.0,
+            "bbox": [
+              0,
+              13,
+              15,
+              39
+            ],
+            "height": 26,
+            "width": 15
+          },
+          "5": {
+            "advance": 15.0,
+            "bbox": [
+              0,
+              13,
+              15,
+              40
+            ],
+            "height": 27,
+            "width": 15
+          },
+          "6": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              12,
+              16,
+              40
+            ],
+            "height": 28,
+            "width": 16
+          },
+          "7": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              13,
+              12,
+              39
+            ],
+            "height": 26,
+            "width": 12
+          },
+          "8": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              12,
+              16,
+              40
+            ],
+            "height": 28,
+            "width": 16
+          },
+          "9": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              12,
+              16,
+              40
+            ],
+            "height": 28,
+            "width": 16
+          }
+        }
+      },
+      "raster_sha256": {
+        "24": {
+          "1": "e94f69b9dd8150a724f5835109544dea26eaf95f200e4397c820b87074fc8250",
+          "2": "a4330bbe155a2119707622ca886a75176a14ee48cf3746413340b43c1cfa80bd",
+          "3": "9c6feaf1e1af177fc56dca4941333f4be3c0b5dc9b96bebdb9aa8d9d87dbe21c",
+          "4": "40aa16510932f2a0beb38d9f5872d4c27147d42d972c63ccacf71fbde68bc3e7",
+          "5": "fdc4c4d0d7d66c8e9dc65f4abdbbf3a235bab2a72ecdbd1ff6ecf8e0a1449820",
+          "6": "7909a7f6bcc0f6712184c163ca24d1ce6a3ab06031770f12d44b3e56fff9536b",
+          "7": "5fb5b1fc8e1c459a1fd67d07830525ac2523c90883e1abebe28963aad87ba7c6",
+          "8": "ef4d7c6cfc973e489e9ec1cbc27ef720c4ad98ca1e647b91a94fa2af5a29d5b4",
+          "9": "5540d5d45b94fff4cc64c35c34125293867d3c6d56656c35082d62be200a04fa"
+        },
+        "28": {
+          "1": "e951bd5e34ddf8122acc048655a91ac0ce1e51a01bfe8ef3db3bc0a44fb51d3a",
+          "2": "c67649e8f9e906c221a3335807e37710c809b7949f66cf6031cea2fb04ef9e92",
+          "3": "ff17eb8aeba024f9afa08ecfc88a18674730c25fd681ec5b02645f7faa4ae8f5",
+          "4": "9f41b0ab54084845efb2517f20dd1e958fd156722a8e182c4262a8b56fb9848f",
+          "5": "e78f67a1e6289eba4e3b70d379cbcdd52310af2895b2cd3502a7cb2d3efdf0c6",
+          "6": "18e3f8ff3272156ea0929a4eb243419e7e91e43f936b8e700573304e958aa3cb",
+          "7": "11c166331efbdc876745d926e4cd12780fc381fba9c49b24a4ba92c8b720bfe3",
+          "8": "d111ab9b824032189b9981912cbbe351bd463c7464e30784cab6ea654d39bbe5",
+          "9": "5aada57ed1027cc376b12a5a9d379cfef190938745578a9f8693c7769a277d43"
+        },
+        "32": {
+          "1": "2fd7c81225f6c63ccaac3252d6fe5bccf888e415012fc5a755073867fb1c0264",
+          "2": "2b22555f58c125400baf0daf622437bf70d1b11c2a7a1f2dc901ff3f92d59013",
+          "3": "e2c0590c06f91ff7bd828b3f3785f4a8964d54d101753afb3d65698ea93f18d0",
+          "4": "82cdb9aba19ce95d2e8d6fb769dd18edf8634053546a9fed22ec091fc357bd62",
+          "5": "9b23e16f1981f3e4b74e90f5e0c9b4703cbf1fa2b1a89f3d83ad3f122577e81a",
+          "6": "603287f3c6310ac2e44ec9846228b0a618448212aed83cc0944e930b38560830",
+          "7": "b5cf61fd5577c42539b8f97c5cccc2376d98671f215f14156991b0e3c5128ba8",
+          "8": "98cce774c0b8846d6f38294ba6322f67ad16bcc93d231e35cd0dcdac4f0db76d",
+          "9": "cc0b81a199d3df7a8bb3b67be9b815eb9fa922a3bd7ebe96e17ad42b2bd92ce5"
+        }
+      },
+      "redistribution": "Retain copyright and OFL; do not sell font alone; honor reserved names for derivatives; keep font software under OFL. Rendered documents/images need not adopt OFL. No binary redistribution in this project.",
+      "settings": {
+        "wght": 400
+      },
+      "status": "TECHNICAL_PASS_VISUAL_REVIEW_PENDING",
+      "subfamily": "Regular",
+      "type": "variable",
+      "version": "Version 4.103;gftools[0.9.33.dev8+g029e19f]"
+    },
+    {
+      "axes": [
+        {
+          "default": 400.0,
+          "max": 900.0,
+          "min": 200.0,
+          "name": "Weight",
+          "tag": "wght"
+        },
+        {
+          "default": 20.0,
+          "max": 60.0,
+          "min": 8.0,
+          "name": "Optical Size",
+          "tag": "opsz"
+        }
+      ],
+      "commit": "83c62e30d87daa70216dab6b984d00d20d96d585",
+      "family": "Source Serif 4",
+      "filename": "SourceSerif4[opsz,wght].ttf",
+      "files": {
+        "OFL.txt": {
+          "bytes": 4400,
+          "sha256": "5f94c3fd3a23131a417ab5a0c8452de57e70c3cfb9f604d88241f7065ebf9fd9",
+          "url": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/sourceserif4/OFL.txt"
+        },
+        "SourceSerif4[opsz,wght].ttf": {
+          "bytes": 1209508,
+          "sha256": "97b2d4da6e3cb494b5a1e66ae176914d852ccabef49e0c02c0df25f3e39aca0b",
+          "url": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/sourceserif4/SourceSerif4%5Bopsz%2Cwght%5D.ttf"
+        }
+      },
+      "font_id": "source_serif_4",
+      "glyphs": {
+        "1": "one",
+        "2": "two",
+        "3": "three",
+        "4": "four",
+        "5": "five",
+        "6": "six",
+        "7": "seven",
+        "8": "eight",
+        "9": "nine"
+      },
+      "license": "SIL OFL 1.1",
+      "license_file": "OFL.txt",
+      "name_table": {
+        "0": "\u00a9 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name \u2018Source\u2019.",
+        "1": "Source Serif 4",
+        "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an \u2018AS IS\u2019 BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+        "14": "http://scripts.sil.org/OFL",
+        "16": null,
+        "17": null,
+        "2": "Regular",
+        "5": "Version 4.004;hotconv 1.0.116;makeotfexe 2.5.65601"
+      },
+      "official_repository": "https://github.com/google/fonts",
+      "pillow_boxes": {
+        "24": {
+          "1": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              25
+            ],
+            "height": 16,
+            "width": 12
+          },
+          "2": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              25
+            ],
+            "height": 16,
+            "width": 12
+          },
+          "3": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              26
+            ],
+            "height": 17,
+            "width": 12
+          },
+          "4": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              26
+            ],
+            "height": 17,
+            "width": 12
+          },
+          "5": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              26
+            ],
+            "height": 17,
+            "width": 12
+          },
+          "6": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              26
+            ],
+            "height": 17,
+            "width": 12
+          },
+          "7": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              25
+            ],
+            "height": 16,
+            "width": 12
+          },
+          "8": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              26
+            ],
+            "height": 17,
+            "width": 12
+          },
+          "9": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              9,
+              12,
+              26
+            ],
+            "height": 17,
+            "width": 12
+          }
+        },
+        "28": {
+          "1": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              30
+            ],
+            "height": 19,
+            "width": 14
+          },
+          "2": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              30
+            ],
+            "height": 19,
+            "width": 14
+          },
+          "3": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              31
+            ],
+            "height": 20,
+            "width": 14
+          },
+          "4": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              31
+            ],
+            "height": 20,
+            "width": 14
+          },
+          "5": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              31
+            ],
+            "height": 20,
+            "width": 14
+          },
+          "6": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              31
+            ],
+            "height": 20,
+            "width": 14
+          },
+          "7": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              30
+            ],
+            "height": 19,
+            "width": 14
+          },
+          "8": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              31
+            ],
+            "height": 20,
+            "width": 14
+          },
+          "9": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              11,
+              14,
+              31
+            ],
+            "height": 20,
+            "width": 14
+          }
+        },
+        "32": {
+          "1": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              13,
+              16,
+              34
+            ],
+            "height": 21,
+            "width": 16
+          },
+          "2": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              12,
+              16,
+              34
+            ],
+            "height": 22,
+            "width": 16
+          },
+          "3": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              12,
+              16,
+              35
+            ],
+            "height": 23,
+            "width": 16
+          },
+          "4": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              13,
+              16,
+              35
+            ],
+            "height": 22,
+            "width": 16
+          },
+          "5": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              13,
+              16,
+              35
+            ],
+            "height": 22,
+            "width": 16
+          },
+          "6": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              12,
+              16,
+              35
+            ],
+            "height": 23,
+            "width": 16
+          },
+          "7": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              13,
+              16,
+              34
+            ],
+            "height": 21,
+            "width": 16
+          },
+          "8": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              12,
+              16,
+              35
+            ],
+            "height": 23,
+            "width": 16
+          },
+          "9": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              12,
+              16,
+              35
+            ],
+            "height": 23,
+            "width": 16
+          }
+        }
+      },
+      "raster_sha256": {
+        "24": {
+          "1": "b1e836168f5f225522712f94bacf9fca977e40e1d75ee61bfee135836bbda3eb",
+          "2": "59633111abf689d171f29d59d53bc5056ad77cb9f20d4376fa61666220c91904",
+          "3": "ea01c402d699b86b5ee1177f63ba0a6db19615f5fb6467f62cbd87d5a0eb3e85",
+          "4": "54fb86a231833db7786734b45d657ed90a8cbbff5ea7e003b01f6c7fc5d8363f",
+          "5": "69a0509f8bafec655e7e8f5356d0db5d06bfc5edc48de16423e28407252bde75",
+          "6": "7942ecd921ced673f052f0185723dfc4b2266d7b9346c212e4c06aac3ddcecc6",
+          "7": "8c1581d554e612d72ec73e0ca1d476b7ee801e0c621619e257f247dfe2ffdfef",
+          "8": "9d38d92e9c4bb04302db4646dc9b3937ceaab55e1c479d5af69ca60a594047a7",
+          "9": "a31cb112377415f942d713366f862208d5624f53483d1f0298c1525d9fd76ced"
+        },
+        "28": {
+          "1": "6b52da9c677857d12dd64dbed5ec31285c58230a70c06f8472983d51ea784f60",
+          "2": "2044eff9174546579509a303d2d459d53f254b0ce0bf3568af33d7b6c1f1b15a",
+          "3": "9b9b0e0304b06d43f2202f56fe23854ee8c1524ef689a3a2f727f4f433b9c7db",
+          "4": "03b05a0febc29e3eda78884127a31a33e6a880247136fe9fe137712b4865b36d",
+          "5": "36ff6876e281a34b56480a3184ee12ca8a6965f72283013f1987684b50f96e3d",
+          "6": "9b9d349b239ad080aa14af0e4096731dd8f296d05a334fdfd2758dffc6d6a630",
+          "7": "6b07d2a06f9d52480097dc30fd8876244c8414924ee9506c209ac2727a16c1a2",
+          "8": "c5102acdb0761c55aaff7f904cb889009dc0399b9fc35c8ae01d7e94f722350e",
+          "9": "fb4e0b3c4fccf42b318e313206c92215982a13205b8bfec283291bd44ac264a6"
+        },
+        "32": {
+          "1": "b15abd075d5f3f64bfa95064585ccba39cc23fbc83991730acaf33a0f439d2a8",
+          "2": "f446d052226ab43544f3a4066c751e2d250e0154d9281d01d5e995bb030fc783",
+          "3": "4af0482f2de4679b82f20efc16d05da591038e2658d67d607e0607dfac1b217f",
+          "4": "a4866c323e6646047697db8ee408c318a686c2d413211658b7dc928a14a393de",
+          "5": "f9b70c7e44086aeeab05d8ead4d321a74574411511910e63ab619d39166a8245",
+          "6": "31a41c1a893187606518a61d25ad6f3ec9cf42e3a45b3e7135de2b176167795b",
+          "7": "edd0a4d9ce40f6f4bc7754b3c8bcb4b42bd8d4aafb64e56e88f2353b3fc04027",
+          "8": "62dd5f45d4987868988892fbbbf108a54baacf76399c5b130ab72e4c51873fea",
+          "9": "5e874102e8d044f8cf8bc0f7c742ba926a9171be7e0282a05e26dbea792aa0cb"
+        }
+      },
+      "redistribution": "Retain copyright and OFL; do not sell font alone; honor reserved names for derivatives; keep font software under OFL. Rendered documents/images need not adopt OFL. No binary redistribution in this project.",
+      "settings": {
+        "opsz": 20,
+        "wght": 400
+      },
+      "status": "TECHNICAL_PASS_VISUAL_REVIEW_PENDING",
+      "subfamily": "Regular",
+      "type": "variable",
+      "version": "Version 4.004;hotconv 1.0.116;makeotfexe 2.5.65601"
+    },
+    {
+      "axes": [],
+      "commit": "83c62e30d87daa70216dab6b984d00d20d96d585",
+      "family": "Atkinson Hyperlegible",
+      "filename": "AtkinsonHyperlegible-Regular.ttf",
+      "files": {
+        "AtkinsonHyperlegible-Regular.ttf": {
+          "bytes": 54348,
+          "sha256": "7fb917c89019896d0b52ee84b7cbb3304c18cb90b19a62f5e32712bd23e97669",
+          "url": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/atkinsonhyperlegible/AtkinsonHyperlegible-Regular.ttf"
+        },
+        "OFL.txt": {
+          "bytes": 4352,
+          "sha256": "f32d22b3908fcad2c86a74000614ec22e6a7f66ea7e867e616026a27aebdc143",
+          "url": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/atkinsonhyperlegible/OFL.txt"
+        }
+      },
+      "font_id": "atkinson_hyperlegible",
+      "glyphs": {
+        "1": "one",
+        "2": "two",
+        "3": "three",
+        "4": "four",
+        "5": "five",
+        "6": "six",
+        "7": "seven",
+        "8": "eight",
+        "9": "nine"
+      },
+      "license": "SIL OFL 1.1",
+      "license_file": "OFL.txt",
+      "name_table": {
+        "0": "Copyright 2020 Braille Institute of America, Inc.",
+        "1": "Atkinson Hyperlegible",
+        "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+        "14": "https://scripts.sil.org/OFL",
+        "16": null,
+        "17": null,
+        "2": "Regular",
+        "5": "Version 1.006; ttfautohint (v1.8.3)"
+      },
+      "official_repository": "https://github.com/google/fonts",
+      "pillow_boxes": {
+        "24": {
+          "1": {
+            "advance": 10.0,
+            "bbox": [
+              0,
+              7,
+              10,
+              23
+            ],
+            "height": 16,
+            "width": 10
+          },
+          "2": {
+            "advance": 13.0,
+            "bbox": [
+              0,
+              7,
+              13,
+              23
+            ],
+            "height": 16,
+            "width": 13
+          },
+          "3": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              7,
+              14,
+              23
+            ],
+            "height": 16,
+            "width": 14
+          },
+          "4": {
+            "advance": 15.0,
+            "bbox": [
+              0,
+              7,
+              15,
+              23
+            ],
+            "height": 16,
+            "width": 15
+          },
+          "5": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              7,
+              14,
+              23
+            ],
+            "height": 16,
+            "width": 14
+          },
+          "6": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              7,
+              14,
+              23
+            ],
+            "height": 16,
+            "width": 14
+          },
+          "7": {
+            "advance": 12.0,
+            "bbox": [
+              0,
+              7,
+              12,
+              23
+            ],
+            "height": 16,
+            "width": 12
+          },
+          "8": {
+            "advance": 15.0,
+            "bbox": [
+              0,
+              7,
+              15,
+              23
+            ],
+            "height": 16,
+            "width": 15
+          },
+          "9": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              7,
+              14,
+              23
+            ],
+            "height": 16,
+            "width": 14
+          }
+        },
+        "28": {
+          "1": {
+            "advance": 11.0,
+            "bbox": [
+              0,
+              8,
+              11,
+              27
+            ],
+            "height": 19,
+            "width": 11
+          },
+          "2": {
+            "advance": 15.0,
+            "bbox": [
+              0,
+              8,
+              15,
+              27
+            ],
+            "height": 19,
+            "width": 15
+          },
+          "3": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              8,
+              16,
+              27
+            ],
+            "height": 19,
+            "width": 16
+          },
+          "4": {
+            "advance": 17.0,
+            "bbox": [
+              0,
+              8,
+              17,
+              27
+            ],
+            "height": 19,
+            "width": 17
+          },
+          "5": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              8,
+              16,
+              27
+            ],
+            "height": 19,
+            "width": 16
+          },
+          "6": {
+            "advance": 17.0,
+            "bbox": [
+              0,
+              8,
+              17,
+              27
+            ],
+            "height": 19,
+            "width": 17
+          },
+          "7": {
+            "advance": 14.0,
+            "bbox": [
+              0,
+              8,
+              14,
+              27
+            ],
+            "height": 19,
+            "width": 14
+          },
+          "8": {
+            "advance": 17.0,
+            "bbox": [
+              0,
+              8,
+              17,
+              27
+            ],
+            "height": 19,
+            "width": 17
+          },
+          "9": {
+            "advance": 17.0,
+            "bbox": [
+              0,
+              8,
+              17,
+              27
+            ],
+            "height": 19,
+            "width": 17
+          }
+        },
+        "32": {
+          "1": {
+            "advance": 13.0,
+            "bbox": [
+              0,
+              10,
+              13,
+              31
+            ],
+            "height": 21,
+            "width": 13
+          },
+          "2": {
+            "advance": 18.0,
+            "bbox": [
+              0,
+              10,
+              18,
+              31
+            ],
+            "height": 21,
+            "width": 18
+          },
+          "3": {
+            "advance": 18.0,
+            "bbox": [
+              0,
+              10,
+              18,
+              31
+            ],
+            "height": 21,
+            "width": 18
+          },
+          "4": {
+            "advance": 20.0,
+            "bbox": [
+              0,
+              10,
+              20,
+              31
+            ],
+            "height": 21,
+            "width": 20
+          },
+          "5": {
+            "advance": 19.0,
+            "bbox": [
+              0,
+              10,
+              19,
+              31
+            ],
+            "height": 21,
+            "width": 19
+          },
+          "6": {
+            "advance": 19.0,
+            "bbox": [
+              0,
+              10,
+              19,
+              31
+            ],
+            "height": 21,
+            "width": 19
+          },
+          "7": {
+            "advance": 16.0,
+            "bbox": [
+              0,
+              10,
+              16,
+              31
+            ],
+            "height": 21,
+            "width": 16
+          },
+          "8": {
+            "advance": 20.0,
+            "bbox": [
+              0,
+              10,
+              20,
+              31
+            ],
+            "height": 21,
+            "width": 20
+          },
+          "9": {
+            "advance": 19.0,
+            "bbox": [
+              0,
+              10,
+              19,
+              31
+            ],
+            "height": 21,
+            "width": 19
+          }
+        }
+      },
+      "raster_sha256": {
+        "24": {
+          "1": "7571b993b45b7e897765102ccc7411c345d587b1c07c328f80fd5cc37fdecca5",
+          "2": "a35ee9c825d7b3567caec70cb8f0f1cf165dd8738aeb12e16edc0ef1ca79db14",
+          "3": "a60a96be4d2213778a163ab01cf069bcf5f448e0cb78b57944b6c45d91d12d8c",
+          "4": "abbc73b08b260addbad3e5ee7ccf4d4d7de1490720ec5e32afbf59e27f5a020d",
+          "5": "434d6f606be48715da1290f97ea3852d95818b70c7f4f4e431a170c638505729",
+          "6": "b4ca687a8d072901bdfde7f107676bbc66224d7fa0004f674f6030b145c71096",
+          "7": "b4f7fe89c26adf6d55be36e81af998535abbb7227d3ecc3262595f50b5174006",
+          "8": "e1d67e7d717af295e584d05a27c1fa795f8ce7f825b32dd7de588be60c3625ec",
+          "9": "80b62faad01ac0d5cf72631287f06ca385b5bb4e9522811e8d1e0d867391cb03"
+        },
+        "28": {
+          "1": "d3e4de18fa9dc1c2a4122d8749b70c7db331565d7373dbc3e86f6d14eaa79877",
+          "2": "33dfef5c2d5c2c4c1e9c843e33407142052580257158e41684bbaf7af4b8a289",
+          "3": "30b8428a582dcf63878a0fdd6c88cd6dba4e807159636cb32faa14474c158cea",
+          "4": "6c0478303116d380a91b0c71aa6c203d35dede34275d57574b853374c37ffefb",
+          "5": "a32ed580409e5056729b5806923d26065864d2ed11be6d6124ce7d1a43bdf02e",
+          "6": "c166a032d047f61bcc257cae4d2bf3f9be61ee1f494c66cd1607d20842d607ea",
+          "7": "acb4fa563f03773f1e8f9394c6c7563f09e5f87cb06b1e1fda0eb764f42af484",
+          "8": "c9b617c08541f86cfddb9521896c854cb337164b9be931e5883238287c32fc49",
+          "9": "5edcd99343f4eb0c8aa9125eecb1c3b76db2474f3862213c236bfc7b2114a433"
+        },
+        "32": {
+          "1": "2a7fef22943d58cca86c27a7eb603872aeaeae8adc7743dec2127b027b6fd765",
+          "2": "5654e2be850927e3226a1a35a8cbb632888dba86a544ff6516b9db7188135435",
+          "3": "26f463d7273f7e7e13258d17c8c5a9a1edcee404b87659337ecff9ccfe4c716f",
+          "4": "7afb83854c6678f768adf316a77630aef09068690ee01c72cc4d34451cdf5ef0",
+          "5": "fb80b7f16fec4ea3bd26e829d6d61c195f462ae898811ac4bcebc0b25720d188",
+          "6": "c8478e15093c35ce7c8e1440ce51d85e0a32087ba14bb4c0076ba81c90cde6fd",
+          "7": "bfdbf2cb3e8488eca800799634c25715e7ff143d1d6770adb2b298873c21a421",
+          "8": "70af91f584937cb170de28b0c39ab0cf496e91a677535a6201bff988999ef6d0",
+          "9": "4fca91513c961eece8a2e33f757ea2bc2955e3cbf4093c0140dc63c4d1bb0b99"
+        }
+      },
+      "redistribution": "Retain copyright and OFL; do not sell font alone; honor reserved names for derivatives; keep font software under OFL. Rendered documents/images need not adopt OFL. No binary redistribution in this project.",
+      "settings": {},
+      "status": "TECHNICAL_PASS_VISUAL_REVIEW_PENDING",
+      "subfamily": "Regular",
+      "type": "static",
+      "version": "Version 1.006; ttfautohint (v1.8.3)"
+    }
+  ],
+  "schema_name": "stage5d-font-register",
+  "schema_version": 1,
+  "source_commit": "83c62e30d87daa70216dab6b984d00d20d96d585"
+}

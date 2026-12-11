@@ -1,0 +1,132 @@
+{
+  "approval": "owner authorized Group-only production integration;2026-12-11",
+  "architecture_version": "recognition-group-ink-ocr-v1",
+  "baseline_manifest_sha256": "3a429c65dadc647313a394015a27fb7f81ac4106e1aebf6191bc83a2e5e1f5c4",
+  "evidence": {
+    "artifacts/recognition-recovery-candidate-v1/group-completion.json": "d9e38e1bda1e2cd2327164672b24a1dbd047124d188c2557d32045ac3d0bbd12",
+    "artifacts/recognition-recovery-candidate-v1/group-protected/report.json": "a7b6bbcb3abab840d0335c13288e5337707ad765b98f01628110d751639752e2",
+    "artifacts/recognition-recovery-candidate-v1/group-screen/report.json": "a27e7a095bb9babe7bc3cb9d702231daef48b96b61bd89334df96321bcefe716"
+  },
+  "hash_format": "json-string-keys-v2",
+  "limits": [
+    "no independent new-photo evaluation yet",
+    "real development only6puzzles",
+    "official Stage8 belongs to recognition-ink-ocr-v1 only",
+    "all81cells require user confirmation",
+    "no flag absence or solvability certifies OCR",
+    "periodic display texture remains difficult"
+  ],
+  "models": {
+    "ocr_sha256": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8",
+    "svm_sha256": "90df9a6eb3b65c1a057df961e4a7706f655f35657f6940d528c748a2efc9464b"
+  },
+  "payload_sha256": "4be8e6f0bdf047726a387d392aa2308d3482849ab995c256d8aaba1bcf47c025",
+  "performance_development_only": {
+    "diagnostic_errors": 73,
+    "diagnostic_exact": [
+      657,
+      684
+    ],
+    "monitor_errors": [
+      55,
+      31
+    ],
+    "monitor_exact": [
+      0,
+      2
+    ],
+    "real_errors": 6,
+    "real_exact": [
+      14,
+      18
+    ],
+    "validation_exact": [
+      1200,
+      1200
+    ]
+  },
+  "policy": {
+    "adaptive_preprocessing": false,
+    "architecture": "recognition-group-ink-ocr-v1",
+    "blank": {
+      "central_inset": 3,
+      "drop": 30,
+      "min_area": 3,
+      "p95_method": "linear"
+    },
+    "centering": false,
+    "crop_inset_px": 4,
+    "crop_policy": "inner-cell-crop-v2",
+    "detector_config": {
+      "ambiguity_gap": 0.08,
+      "crossing_support": 0.6,
+      "line_occupancy": 0.45,
+      "max_area_fraction": 0.95,
+      "max_candidates": 32,
+      "max_line_residual": 4.0,
+      "max_side": 1536,
+      "min_area_fraction": 0.03,
+      "min_side": 90
+    },
+    "detector_version": "opencv-grid-baseline-v1",
+    "easyocr": {
+      "allowlist": "123456789",
+      "batch_size": 1,
+      "decoder": "greedy",
+      "detector": false,
+      "download_enabled": false,
+      "input": "shared_saved_automatic_geometry_raw_gray42_A",
+      "workers": 0
+    },
+    "fusion": {
+      "baseline": "immutable SVM grid",
+      "baseline_conflict": "reject proposal and review",
+      "confidence_calibration": false,
+      "eligibility": "unchanged blank_with_ink + parsed single digit",
+      "proposal_conflict": "abstain entire connected component; retain original baseline values",
+      "score_ranking": false,
+      "solver_used": false,
+      "version": "group-fusion-abstain-v1"
+    },
+    "gaussian": false,
+    "geometry_fallback": false,
+    "gray_shape": [
+      42,
+      42
+    ],
+    "low_margin_nonblank_per_board": 5,
+    "margin_tie": "row-major",
+    "new_conflict": "reject",
+    "ocr_arm": "raw_A",
+    "replacement": "only_blank_with_ink_and_valid_single_digit",
+    "review": "group components + unresolved OCR + remaining baseline conflicts; all81 confirmation",
+    "routing": [
+      "blank_with_ink",
+      "low_margin_rank",
+      "sudoku_conflict"
+    ],
+    "score_calibration": false,
+    "svm": "svm-256-C1",
+    "svm_arm": "B",
+    "threads": 2,
+    "user_confirmation": "all81_required_before_solving"
+  },
+  "schema_name": "sudoku-recognition-architecture",
+  "schema_version": 1,
+  "sources": {
+    "src/group_recognition_runtime.py": "a2271cbe1d259c87eb8feafb5220cbe4ce6d3141b8d0426106efa902f0ddc2b3",
+    "src/recognition_selection.py": "59de3cfdeb0fdf1ec337d0e7d5b221d808869c4dfe2d95057e2cf92d3b3ec712",
+    "src/recovery_fusion.py": "902926dcb5ac1c4dc204fddc58353e577f1b6252a53dadd89bdcdc98c3ff9796",
+    "src/stage7_api.py": "03b29fc1cb19dfd21b601250caaee2f15f43ad26c443bed30187634eb8f92293"
+  },
+  "versions": {
+    "easyocr": "1.7.2",
+    "numpy": "2.4.6",
+    "opencv-python-headless": "4.13.0.92",
+    "pillow": "10.4.0",
+    "psutil": "7.0.0",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.7.2",
+    "torch": "2.9.1+cpu"
+  }
+}

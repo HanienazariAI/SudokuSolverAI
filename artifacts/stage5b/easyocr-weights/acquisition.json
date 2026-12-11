@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/JaidedAI/EasyOCR/releases/download/v1.3/english_g2.zip",
+  "method": "PowerShell Invoke-WebRequest, standard certificate verification",
+  "archive_bytes": 14040947,
+  "archive_sha256": "1b5eaebf1c062de6205560c97ffcfa8dc0e6f413c340e8adc5cfc57e159f61ff",
+  "font_or_model": "EasyOCR english_g2",
+  "model_bytes": 15143997,
+  "model_sha256": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8",
+  "upstream_md5": "5864788e1821be9e454ec108d61b887d",
+  "md5_verified": true
+}

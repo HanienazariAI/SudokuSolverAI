@@ -1,0 +1,4738 @@
+{
+  "hash_format": "json-string-keys-v2",
+  "negative": [
+    {
+      "kind": "blank",
+      "repeat": 0,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 0,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.0050340999878244475,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "blank",
+      "repeat": 1,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 0,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.004486599995288998,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "blank",
+      "repeat": 2,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 0,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.006823500007158145,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "rectangle",
+      "repeat": 0,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 2,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.013338099990505725,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "rectangle",
+      "repeat": 1,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 2,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.011845200002426282,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "rectangle",
+      "repeat": 2,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 2,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.013587099994765595,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "stripes",
+      "repeat": 0,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 0,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.026879999990342185,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "stripes",
+      "repeat": 1,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 0,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.01257140000234358,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "stripes",
+      "repeat": 2,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 0,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.013932699992437847,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "incomplete",
+      "repeat": 0,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.02543080000032205,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "incomplete",
+      "repeat": 1,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.02847410000686068,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "incomplete",
+      "repeat": 2,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.02546450000954792,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "multiple",
+      "repeat": 0,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                30.5,
+                98.5
+              ],
+              [
+                482.5,
+                100.5
+              ],
+              [
+                480.5,
+                552.5
+              ],
+              [
+                28.5,
+                550.5
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 1.0,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          },
+          {
+            "board_corners_edge_xy": [
+              [
+                600.5,
+                98.5
+              ],
+              [
+                1052.5,
+                100.5
+              ],
+              [
+                1050.5,
+                552.5
+              ],
+              [
+                598.5,
+                550.5
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 1.0,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 2,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1100,
+          1100
+        ],
+        "detection_seconds": 0.034118600000510924,
+        "display_dimensions": [
+          1100,
+          1100
+        ],
+        "mode": "automatic",
+        "reason": "multiple_supported_grids",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "ambiguous"
+      }
+    },
+    {
+      "kind": "multiple",
+      "repeat": 1,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                30.5,
+                98.5
+              ],
+              [
+                482.5,
+                100.5
+              ],
+              [
+                480.5,
+                552.5
+              ],
+              [
+                28.5,
+                550.5
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 1.0,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          },
+          {
+            "board_corners_edge_xy": [
+              [
+                600.5,
+                98.5
+              ],
+              [
+                1052.5,
+                100.5
+              ],
+              [
+                1050.5,
+                552.5
+              ],
+              [
+                598.5,
+                550.5
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 1.0,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 2,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1100,
+          1100
+        ],
+        "detection_seconds": 0.03473590000066906,
+        "display_dimensions": [
+          1100,
+          1100
+        ],
+        "mode": "automatic",
+        "reason": "multiple_supported_grids",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "ambiguous"
+      }
+    },
+    {
+      "kind": "multiple",
+      "repeat": 2,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                30.5,
+                98.5
+              ],
+              [
+                482.5,
+                100.5
+              ],
+              [
+                480.5,
+                552.5
+              ],
+              [
+                28.5,
+                550.5
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 1.0,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          },
+          {
+            "board_corners_edge_xy": [
+              [
+                600.5,
+                98.5
+              ],
+              [
+                1052.5,
+                100.5
+              ],
+              [
+                1050.5,
+                552.5
+              ],
+              [
+                598.5,
+                550.5
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    51,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 1.0,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 2,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1100,
+          1100
+        ],
+        "detection_seconds": 0.03206080000381917,
+        "display_dimensions": [
+          1100,
+          1100
+        ],
+        "mode": "automatic",
+        "reason": "multiple_supported_grids",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "ambiguous"
+      }
+    },
+    {
+      "kind": "non_sudoku_grid",
+      "repeat": 0,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.02041119999194052,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "non_sudoku_grid",
+      "repeat": 1,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.020022600001539104,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    },
+    {
+      "kind": "non_sudoku_grid",
+      "repeat": 2,
+      "result": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          600,
+          600
+        ],
+        "detection_seconds": 0.022083700008806773,
+        "display_dimensions": [
+          600,
+          600
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      }
+    }
+  ],
+  "negative_count": 18,
+  "negative_false_accepts": 0,
+  "ocr_calls": 0,
+  "pass": true,
+  "payload_sha256": "f3d775d1cae2edbddc2213d8eda61ead2a3d3b870b77c4c6d6bf6609afded644",
+  "previous_valid_changed_corners": 0,
+  "previous_valid_lost": 0,
+  "real": [
+    {
+      "image_sha256": "73dd621b98f85f9b5ea49712ddb6f6e857cfaddcdd94caf97078f936060460f8",
+      "iou_to_previous": 1.0000000530538518,
+      "key": "R01_challenging",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            109.19826338639653,
+            695.8333333333334
+          ],
+          [
+            1044.4688856729379,
+            692.5
+          ],
+          [
+            1057.8060781476122,
+            1635.8333333333335
+          ],
+          [
+            99.19536903039075,
+            1632.5
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                109.19826338639653,
+                695.8333333333334
+              ],
+              [
+                1044.4688856729379,
+                692.5
+              ],
+              [
+                1057.8060781476122,
+                1635.8333333333335
+              ],
+              [
+                99.19536903039075,
+                1632.5
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    0.9851485148514851,
+                    0.9727722772277227,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    150,
+                    200,
+                    249,
+                    299,
+                    349,
+                    400,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9851485148514851,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    50,
+                    100,
+                    151,
+                    201,
+                    251,
+                    300,
+                    350,
+                    400,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9971534653465346,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          691,
+          1536
+        ],
+        "detection_seconds": 0.04531540001335088,
+        "display_dimensions": [
+          1152,
+          2560
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.5998263888888888,
+          0.6
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "10d4e39bd710befd553ed75cd73e9ae5c5a4af37d4a49c5b49e92d39219dfea8",
+      "iou_to_previous": 1.0000000600949737,
+      "key": "R01_diffuse",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            110.86541244573084,
+            774.1666666666667
+          ],
+          [
+            1034.465991316932,
+            772.5
+          ],
+          [
+            1042.8017366136035,
+            1692.5
+          ],
+          [
+            117.53400868306802,
+            1699.1666666666667
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                110.86541244573084,
+                774.1666666666667
+              ],
+              [
+                1034.465991316932,
+                772.5
+              ],
+              [
+                1042.8017366136035,
+                1692.5
+              ],
+              [
+                117.53400868306802,
+                1699.1666666666667
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    0.9925742574257426,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.995049504950495,
+                    1.0,
+                    0.9801980198019802,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    101,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    400,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9826732673267327,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    51,
+                    101,
+                    151,
+                    201,
+                    251,
+                    300,
+                    351,
+                    400,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9975247524752475,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          691,
+          1536
+        ],
+        "detection_seconds": 0.09010479999415111,
+        "display_dimensions": [
+          1152,
+          2560
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.5998263888888888,
+          0.6
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "0d2543dc39a9b2bf975aafc073a54f131bff012024392536063fc1968364f71e",
+      "iou_to_previous": 1.0000000352743355,
+      "key": "R01_oblique",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            147.54269175108539,
+            467.5
+          ],
+          [
+            1022.795947901592,
+            687.5
+          ],
+          [
+            964.4457308248915,
+            1587.5
+          ],
+          [
+            107.53111432706224,
+            1690.8333333333335
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                147.54269175108539,
+                467.5
+              ],
+              [
+                1022.795947901592,
+                687.5
+              ],
+              [
+                964.4457308248915,
+                1587.5
+              ],
+              [
+                107.53111432706224,
+                1690.8333333333335
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 2.0,
+                  "occupancy": [
+                    1.0,
+                    0.9628712871287128,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9702970297029703,
+                    0.9900990099009901,
+                    0.9133663366336634,
+                    0.943069306930693,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    49,
+                    98,
+                    148,
+                    198,
+                    248,
+                    298,
+                    347,
+                    398,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9504950495049505,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    150,
+                    201,
+                    250,
+                    299,
+                    350,
+                    400,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.986509900990099,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          691,
+          1536
+        ],
+        "detection_seconds": 0.09333869999682065,
+        "display_dimensions": [
+          1152,
+          2560
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.5998263888888888,
+          0.6
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "f33af53c42515b3eb4906e2bde36e16290a9ffe52d40642ecf1ad5edd34d382c",
+      "iou_to_previous": 0.9999999660138423,
+      "key": "R02_challenging",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            137.5397973950796,
+            707.5
+          ],
+          [
+            921.0998552821998,
+            715.8333333333334
+          ],
+          [
+            1026.1302460202605,
+            1455.8333333333335
+          ],
+          [
+            100.86251808972504,
+            1475.8333333333335
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                137.5397973950796,
+                707.5
+              ],
+              [
+                921.0998552821998,
+                715.8333333333334
+              ],
+              [
+                1026.1302460202605,
+                1455.8333333333335
+              ],
+              [
+                100.86251808972504,
+                1475.8333333333335
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.995049504950495,
+                    1.0,
+                    0.9851485148514851,
+                    0.9826732673267327,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    400,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9752475247524752,
+                    0.9628712871287128,
+                    1.0,
+                    0.9257425742574258,
+                    0.9777227722772277,
+                    1.0,
+                    1.0,
+                    0.9851485148514851,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    101,
+                    151,
+                    201,
+                    251,
+                    301,
+                    351,
+                    401,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.989480198019802,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          691,
+          1536
+        ],
+        "detection_seconds": 0.04056740000669379,
+        "display_dimensions": [
+          1152,
+          2560
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.5998263888888888,
+          0.6
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "62cb595deceba0ff6bc919d420ff73236ad38e7e2e448a8e6720e03581e953e1",
+      "iou_to_previous": 1.0000000644677536,
+      "key": "R02_diffuse",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            90.85962373371926,
+            810.8333333333334
+          ],
+          [
+            1007.7916063675833,
+            815.8333333333334
+          ],
+          [
+            1086.1476121562953,
+            1749.1666666666667
+          ],
+          [
+            49.180897250361795,
+            1770.8333333333335
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                90.85962373371926,
+                810.8333333333334
+              ],
+              [
+                1007.7916063675833,
+                815.8333333333334
+              ],
+              [
+                1086.1476121562953,
+                1749.1666666666667
+              ],
+              [
+                49.180897250361795,
+                1770.8333333333335
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9975247524752475,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    350,
+                    400,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9455445544554455,
+                    0.9900990099009901,
+                    1.0,
+                    0.9752475247524752,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    51,
+                    101,
+                    152,
+                    201,
+                    251,
+                    301,
+                    351,
+                    401,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.995420792079208,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          691,
+          1536
+        ],
+        "detection_seconds": 0.06609469999966677,
+        "display_dimensions": [
+          1152,
+          2560
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.5998263888888888,
+          0.6
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "3227f974f851c1ce9a91fe8e168bf5f55c4fe932dd18297da374a8ce6d4f0518",
+      "iou_to_previous": 0.9999999833235985,
+      "key": "R02_oblique ",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            204.22575976845152,
+            744.1666666666667
+          ],
+          [
+            901.0940665701883,
+            749.1666666666667
+          ],
+          [
+            1051.137481910275,
+            1252.5
+          ],
+          [
+            125.86975397973951,
+            1254.1666666666667
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                204.22575976845152,
+                744.1666666666667
+              ],
+              [
+                901.0940665701883,
+                749.1666666666667
+              ],
+              [
+                1051.137481910275,
+                1252.5
+              ],
+              [
+                125.86975397973951,
+                1254.1666666666667
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    51,
+                    101,
+                    151,
+                    201,
+                    251,
+                    300,
+                    350,
+                    400,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 2.0,
+                  "occupancy": [
+                    1.0,
+                    0.9678217821782178,
+                    0.9851485148514851,
+                    1.0,
+                    0.9826732673267327,
+                    0.9975247524752475,
+                    1.0,
+                    0.9975247524752475,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    51,
+                    102,
+                    152,
+                    202,
+                    253,
+                    302,
+                    353,
+                    402,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9965346534653465,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          691,
+          1536
+        ],
+        "detection_seconds": 0.06648819999827538,
+        "display_dimensions": [
+          1152,
+          2560
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.5998263888888888,
+          0.6
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "28ed470fa250dc58dcc5a3fcb72d1089bff6933e5fd999bdabeb0a98576706b7",
+      "iou_to_previous": 1.0000000446348614,
+      "key": "R03_challenging",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            677.5,
+            115.86685962373373
+          ],
+          [
+            1589.1666666666667,
+            140.87409551374822
+          ],
+          [
+            1554.1666666666667,
+            1024.4630969609264
+          ],
+          [
+            682.5,
+            1002.7901591895804
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                677.5,
+                115.86685962373373
+              ],
+              [
+                1589.1666666666667,
+                140.87409551374822
+              ],
+              [
+                1554.1666666666667,
+                1024.4630969609264
+              ],
+              [
+                682.5,
+                1002.7901591895804
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    0.9925742574257426,
+                    0.9529702970297029,
+                    1.0,
+                    0.995049504950495,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    151,
+                    201,
+                    251,
+                    300,
+                    350,
+                    400,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    0.9876237623762376,
+                    0.9381188118811881,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9900990099009901,
+                    0.9801980198019802,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    101,
+                    151,
+                    201,
+                    250,
+                    300,
+                    350,
+                    400,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9918316831683168,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1536,
+          691
+        ],
+        "detection_seconds": 0.04291139999986626,
+        "display_dimensions": [
+          2560,
+          1152
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.6,
+          0.5998263888888888
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "0d5faf09fa1484573897f0b75f0be0868666a5a2721fbdf538d4f3b4500943f7",
+      "iou_to_previous": 1.0000000371641973,
+      "key": "R03_diffuse.jpg",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            617.5,
+            65.85238784370478
+          ],
+          [
+            1637.5,
+            120.86830680173662
+          ],
+          [
+            1599.1666666666667,
+            1081.1461649782925
+          ],
+          [
+            614.1666666666667,
+            1094.4833574529669
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                617.5,
+                65.85238784370478
+              ],
+              [
+                1637.5,
+                120.86830680173662
+              ],
+              [
+                1599.1666666666667,
+                1081.1461649782925
+              ],
+              [
+                614.1666666666667,
+                1094.4833574529669
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9925742574257426,
+                    1.0,
+                    1.0,
+                    0.9975247524752475,
+                    1.0,
+                    1.0,
+                    0.995049504950495,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    49,
+                    100,
+                    149,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    0.995049504950495,
+                    1.0,
+                    1.0,
+                    0.9975247524752475,
+                    1.0,
+                    0.9801980198019802,
+                    0.9975247524752475,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    50,
+                    100,
+                    150,
+                    201,
+                    250,
+                    300,
+                    350,
+                    401,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9977722772277227,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1536,
+          691
+        ],
+        "detection_seconds": 0.04592249999404885,
+        "display_dimensions": [
+          2560,
+          1152
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.6,
+          0.5998263888888888
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "6318f2e554f03f1d9e0a1093b303e6f6673d30045972e003e822a5fee54aeaa2",
+      "iou_to_previous": 0.9999999886551864,
+      "key": "R03_oblique",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            685.8333333333334,
+            99.19536903039075
+          ],
+          [
+            1625.8333333333335,
+            99.19536903039075
+          ],
+          [
+            1585.8333333333335,
+            1091.1490593342983
+          ],
+          [
+            669.1666666666667,
+            1009.4587554269176
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                685.8333333333334,
+                99.19536903039075
+              ],
+              [
+                1625.8333333333335,
+                99.19536903039075
+              ],
+              [
+                1585.8333333333335,
+                1091.1490593342983
+              ],
+              [
+                669.1666666666667,
+                1009.4587554269176
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.0,
+                  "occupancy": [
+                    0.9975247524752475,
+                    0.9628712871287128,
+                    0.9925742574257426,
+                    0.9777227722772277,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9975247524752475,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    150,
+                    201,
+                    251,
+                    300,
+                    350,
+                    400,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    0.9925742574257426,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9851485148514851,
+                    1.0,
+                    0.9628712871287128,
+                    0.9851485148514851,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    50,
+                    101,
+                    151,
+                    201,
+                    250,
+                    300,
+                    350,
+                    401,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9926980198019801,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1536,
+          691
+        ],
+        "detection_seconds": 0.0441380999982357,
+        "display_dimensions": [
+          2560,
+          1152
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.6,
+          0.5998263888888888
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "d29dd28e088500ec3cbade25752d2568da5f664e0863b30205c859182f8af672",
+      "iou_to_previous": 0.9999999631600451,
+      "key": "R04_challenging",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            1075.8333333333335,
+            77.52243125904486
+          ],
+          [
+            1779.1666666666667,
+            385.94500723589005
+          ],
+          [
+            1494.1666666666667,
+            1101.151953690304
+          ],
+          [
+            760.8333333333334,
+            797.7308248914617
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                1075.8333333333335,
+                77.52243125904486
+              ],
+              [
+                1779.1666666666667,
+                385.94500723589005
+              ],
+              [
+                1494.1666666666667,
+                1101.151953690304
+              ],
+              [
+                760.8333333333334,
+                797.7308248914617
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9455445544554455,
+                    0.9826732673267327,
+                    1.0,
+                    0.9975247524752475,
+                    0.9851485148514851,
+                    1.0,
+                    0.9975247524752475,
+                    0.9851485148514851,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    101,
+                    150,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9133663366336634,
+                    0.9603960396039604,
+                    1.0,
+                    0.9975247524752475,
+                    0.9876237623762376,
+                    1.0,
+                    0.9801980198019802,
+                    0.995049504950495,
+                    1.0
+                  ],
+                  "positions": [
+                    2,
+                    51,
+                    101,
+                    151,
+                    201,
+                    250,
+                    299,
+                    350,
+                    400,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9863861386138614,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1536,
+          691
+        ],
+        "detection_seconds": 0.03911539999535307,
+        "display_dimensions": [
+          2560,
+          1152
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.6,
+          0.5998263888888888
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "a15459bd249b393a2e4011ebc7a51b17ecb84a9c5abadf70add7eb145e046cdc",
+      "iou_to_previous": 1.0000000601838663,
+      "key": "R04_diffuse",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            690.8333333333334,
+            59.183791606367585
+          ],
+          [
+            1759.1666666666667,
+            74.18813314037627
+          ],
+          [
+            1745.8333333333335,
+            1094.4833574529669
+          ],
+          [
+            719.1666666666667,
+            1122.82489146165
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                690.8333333333334,
+                59.183791606367585
+              ],
+              [
+                1759.1666666666667,
+                74.18813314037627
+              ],
+              [
+                1745.8333333333335,
+                1094.4833574529669
+              ],
+              [
+                719.1666666666667,
+                1122.82489146165
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 0.5,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9925742574257426,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    50,
+                    100,
+                    150,
+                    200,
+                    249,
+                    298,
+                    349,
+                    399,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    51,
+                    101,
+                    151,
+                    200,
+                    250,
+                    299,
+                    350,
+                    400,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9996287128712871,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1536,
+          691
+        ],
+        "detection_seconds": 0.03809839999303222,
+        "display_dimensions": [
+          2560,
+          1152
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.6,
+          0.5998263888888888
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "f53dfc09f6d76cbafa6975ec7faffdd823efca22db6aa75689b9f93320490b17",
+      "iou_to_previous": 0.9999999715776793,
+      "key": "R04_oblique",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            569.1666666666667,
+            164.21418234442837
+          ],
+          [
+            1625.8333333333335,
+            169.21562952243127
+          ],
+          [
+            1554.1666666666667,
+            1029.464544138929
+          ],
+          [
+            679.1666666666667,
+            1054.4717800289436
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                569.1666666666667,
+                164.21418234442837
+              ],
+              [
+                1625.8333333333335,
+                169.21562952243127
+              ],
+              [
+                1554.1666666666667,
+                1029.464544138929
+              ],
+              [
+                679.1666666666667,
+                1054.4717800289436
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9876237623762376,
+                    1.0,
+                    1.0,
+                    0.9975247524752475,
+                    0.9975247524752475,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    151,
+                    200,
+                    250,
+                    299,
+                    349,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9975247524752475,
+                    0.9876237623762376,
+                    1.0,
+                    1.0,
+                    0.9727722772277227,
+                    1.0,
+                    1.0,
+                    0.9925742574257426,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    50,
+                    99,
+                    149,
+                    199,
+                    249,
+                    298,
+                    349,
+                    400,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9966584158415841,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1536,
+          691
+        ],
+        "detection_seconds": 0.04419210000196472,
+        "display_dimensions": [
+          2560,
+          1152
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.6,
+          0.5998263888888888
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "31c850ab16e37fb4a326bf78cdbf452522c3a0bb69ff9e840e26dd447cff44f2",
+      "iou_to_previous": 1.0000000580840078,
+      "key": "R05_challenging",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            224.23154848046312,
+            747.5
+          ],
+          [
+            1037.8002894356007,
+            725.8333333333334
+          ],
+          [
+            1074.4775687409551,
+            1555.8333333333335
+          ],
+          [
+            114.19971056439942,
+            1534.1666666666667
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                224.23154848046312,
+                747.5
+              ],
+              [
+                1037.8002894356007,
+                725.8333333333334
+              ],
+              [
+                1074.4775687409551,
+                1555.8333333333335
+              ],
+              [
+                114.19971056439942,
+                1534.1666666666667
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9975247524752475,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9777227722772277,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    149,
+                    199,
+                    249,
+                    299,
+                    349,
+                    400,
+                    447
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9628712871287128,
+                    0.8663366336633663,
+                    0.9554455445544554,
+                    0.905940594059406,
+                    1.0,
+                    1.0,
+                    0.9678217821782178,
+                    0.9504950495049505,
+                    1.0
+                  ],
+                  "positions": [
+                    2,
+                    51,
+                    101,
+                    151,
+                    202,
+                    251,
+                    301,
+                    351,
+                    401,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9792079207920792,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          691,
+          1536
+        ],
+        "detection_seconds": 0.03620109999610577,
+        "display_dimensions": [
+          1152,
+          2560
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.5998263888888888,
+          0.6
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "dbf3bae046a73e401e511b9a0fd60f10a35b2d7cb018d7e934775950b9436b66",
+      "iou_to_previous": 1.000000034059405,
+      "key": "R05_diffuse",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            90.85962373371926,
+            844.1666666666667
+          ],
+          [
+            1084.480463096961,
+            867.5
+          ],
+          [
+            1086.1476121562953,
+            1877.5
+          ],
+          [
+            52.515195369030394,
+            1860.8333333333335
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                90.85962373371926,
+                844.1666666666667
+              ],
+              [
+                1084.480463096961,
+                867.5
+              ],
+              [
+                1086.1476121562953,
+                1877.5
+              ],
+              [
+                52.515195369030394,
+                1860.8333333333335
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.995049504950495,
+                    0.9975247524752475,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    48,
+                    99,
+                    149,
+                    199,
+                    249,
+                    299,
+                    350,
+                    400,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9851485148514851,
+                    0.9603960396039604,
+                    1.0,
+                    1.0,
+                    0.9900990099009901,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    149,
+                    200,
+                    249,
+                    300,
+                    351,
+                    401,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.996410891089109,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          691,
+          1536
+        ],
+        "detection_seconds": 0.038652100003673695,
+        "display_dimensions": [
+          1152,
+          2560
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.5998263888888888,
+          0.6
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "4c823b9abac1ef067ff3743a739f54ab7784dcc87e2870e84f1a39a0e2b2cf16",
+      "iou_to_previous": 1.00000004520265,
+      "key": "R05_oblique",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            229.23299565846602,
+            800.8333333333334
+          ],
+          [
+            1071.1432706222865,
+            634.1666666666667
+          ],
+          [
+            1129.493487698987,
+            1559.1666666666667
+          ],
+          [
+            82.52387843704777,
+            1605.8333333333335
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                229.23299565846602,
+                800.8333333333334
+              ],
+              [
+                1071.1432706222865,
+                634.1666666666667
+              ],
+              [
+                1129.493487698987,
+                1559.1666666666667
+              ],
+              [
+                82.52387843704777,
+                1605.8333333333335
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9777227722772277,
+                    0.948019801980198,
+                    1.0,
+                    0.9975247524752475,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    2,
+                    50,
+                    100,
+                    149,
+                    199,
+                    248,
+                    299,
+                    349,
+                    400,
+                    447
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.849009900990099,
+                    0.7079207920792079,
+                    0.7896039603960396,
+                    0.849009900990099,
+                    0.9554455445544554,
+                    1.0,
+                    0.9628712871287128,
+                    0.9603960396039604,
+                    1.0
+                  ],
+                  "positions": [
+                    2,
+                    51,
+                    101,
+                    151,
+                    201,
+                    251,
+                    301,
+                    350,
+                    401,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9498762376237624,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          691,
+          1536
+        ],
+        "detection_seconds": 0.05181070000980981,
+        "display_dimensions": [
+          1152,
+          2560
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.5998263888888888,
+          0.6
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "2fbcb6d3bdaa9cd788f98ce7d1018178ccbca5126b787583c1140bfae0898bed",
+      "iou_to_previous": 0.9999999894501911,
+      "key": "R06_challenging",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            885.8333333333334,
+            57.51664254703329
+          ],
+          [
+            1752.5,
+            224.23154848046312
+          ],
+          [
+            1595.8333333333335,
+            1067.808972503618
+          ],
+          [
+            742.5,
+            932.7698986975399
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                885.8333333333334,
+                57.51664254703329
+              ],
+              [
+                1752.5,
+                224.23154848046312
+              ],
+              [
+                1595.8333333333335,
+                1067.808972503618
+              ],
+              [
+                742.5,
+                932.7698986975399
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.9900990099009901,
+                    0.9900990099009901,
+                    1.0,
+                    0.9975247524752475,
+                    1.0,
+                    1.0,
+                    0.9752475247524752,
+                    0.9975247524752475,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    150,
+                    199,
+                    249,
+                    299,
+                    349,
+                    399,
+                    447
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    0.9900990099009901,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9975247524752475,
+                    0.9777227722772277,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    150,
+                    200,
+                    249,
+                    299,
+                    349,
+                    399,
+                    447
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9957920792079207,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1536,
+          691
+        ],
+        "detection_seconds": 0.03754599999228958,
+        "display_dimensions": [
+          2560,
+          1152
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.6,
+          0.5998263888888888
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "cfe5e234933660b507fd247cea2a04e9330d5d914183697b584d06ac7f6466d5",
+      "iou_to_previous": 0.999999929983025,
+      "key": "R06_diffuse",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            710.8333333333334,
+            120.86830680173662
+          ],
+          [
+            1574.1666666666667,
+            185.88712011577425
+          ],
+          [
+            1674.1666666666667,
+            1024.4630969609264
+          ],
+          [
+            624.1666666666667,
+            1031.1316931982635
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                710.8333333333334,
+                120.86830680173662
+              ],
+              [
+                1574.1666666666667,
+                185.88712011577425
+              ],
+              [
+                1674.1666666666667,
+                1024.4630969609264
+              ],
+              [
+                624.1666666666667,
+                1031.1316931982635
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.5,
+                  "occupancy": [
+                    1.0,
+                    0.9826732673267327,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9975247524752475,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    49,
+                    99,
+                    149,
+                    199,
+                    248,
+                    298,
+                    348,
+                    398,
+                    447
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 2.5,
+                  "occupancy": [
+                    1.0,
+                    0.9455445544554455,
+                    0.9232673267326733,
+                    0.9529702970297029,
+                    0.948019801980198,
+                    0.995049504950495,
+                    1.0,
+                    0.9900990099009901,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    4,
+                    53,
+                    104,
+                    153,
+                    203,
+                    252,
+                    302,
+                    352,
+                    401,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9867574257425742,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1536,
+          691
+        ],
+        "detection_seconds": 0.03675220000150148,
+        "display_dimensions": [
+          2560,
+          1152
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.6,
+          0.5998263888888888
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    },
+    {
+      "image_sha256": "c5d3f522b576cd8f409a1045ecc7e8a4d233f95187c255441391d555e79fbd0d",
+      "iou_to_previous": 1.000000061155862,
+      "key": "R06_oblique",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            787.5,
+            67.51953690303908
+          ],
+          [
+            1787.5,
+            77.52243125904486
+          ],
+          [
+            1772.5,
+            1026.1302460202605
+          ],
+          [
+            822.5,
+            1067.808972503618
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                787.5,
+                67.51953690303908
+              ],
+              [
+                1787.5,
+                77.52243125904486
+              ],
+              [
+                1772.5,
+                1026.1302460202605
+              ],
+              [
+                822.5,
+                1067.808972503618
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    150,
+                    199,
+                    249,
+                    298,
+                    349,
+                    399,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 0.0,
+                  "occupancy": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9900990099009901,
+                    0.9975247524752475,
+                    0.9207920792079208,
+                    1.0,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    50,
+                    100,
+                    150,
+                    200,
+                    250,
+                    299,
+                    350,
+                    400,
+                    447
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.995420792079208,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          1536,
+          691
+        ],
+        "detection_seconds": 0.042948600006639026,
+        "display_dimensions": [
+          2560,
+          1152
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          0.6,
+          0.5998263888888888
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "detected",
+      "same_corners": true
+    }
+  ],
+  "real_count": 18,
+  "recent": [
+    {
+      "image": 1,
+      "image_sha256": "fea2a6a3ac3405db714ecde2616841273df2317cf9841b8384fb9a1c023e7d16",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          691,
+          1536
+        ],
+        "detection_seconds": 0.11188850000326056,
+        "display_dimensions": [
+          900,
+          2000
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          0.7677777777777778,
+          0.768
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      },
+      "old_status": "not_found"
+    },
+    {
+      "image": 2,
+      "image_sha256": "0f36dfd1247a89c08169301e2e76bb7d85a5d74635bf5401fc504147f429b5ef",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "board_corners_edge_xy": [
+          [
+            86.5,
+            72.5
+          ],
+          [
+            805.5,
+            91.5
+          ],
+          [
+            805.5,
+            751.5
+          ],
+          [
+            94.5,
+            775.5
+          ]
+        ],
+        "candidate_cap_exceeded": false,
+        "candidates": [
+          {
+            "board_corners_edge_xy": [
+              [
+                86.5,
+                72.5
+              ],
+              [
+                805.5,
+                91.5
+              ],
+              [
+                805.5,
+                751.5
+              ],
+              [
+                94.5,
+                775.5
+              ]
+            ],
+            "evidence": {
+              "axes": [
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.8663366336633663,
+                    0.9752475247524752,
+                    1.0,
+                    0.9628712871287128,
+                    0.9752475247524752,
+                    1.0,
+                    0.9752475247524752,
+                    0.9331683168316832,
+                    1.0
+                  ],
+                  "positions": [
+                    0,
+                    50,
+                    99,
+                    148,
+                    199,
+                    249,
+                    299,
+                    350,
+                    398,
+                    448
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                },
+                {
+                  "median_residual": 1.0,
+                  "occupancy": [
+                    1.0,
+                    0.8341584158415841,
+                    0.7945544554455446,
+                    1.0,
+                    0.9579207920792079,
+                    0.9579207920792079,
+                    1.0,
+                    0.9603960396039604,
+                    0.9653465346534653,
+                    1.0
+                  ],
+                  "positions": [
+                    1,
+                    51,
+                    100,
+                    150,
+                    201,
+                    250,
+                    299,
+                    351,
+                    399,
+                    449
+                  ],
+                  "support": [
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ],
+              "border_support": 4,
+              "crossing_support": 1.0,
+              "score": 0.9579207920792079,
+              "valid": true
+            },
+            "method": "contour",
+            "touches_frame": false
+          }
+        ],
+        "checked_candidates": 11,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          921,
+          838
+        ],
+        "detection_seconds": 0.03709740001067985,
+        "display_dimensions": [
+          921,
+          838
+        ],
+        "mode": "automatic",
+        "reason": "single_supported_bounded_grid",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "detected"
+      },
+      "old_status": "not_found"
+    },
+    {
+      "image": 3,
+      "image_sha256": "8b319fe170bfdb687aaae58ac4cdc07e4b8189d472d1da0088445e5569ce7194",
+      "new": {
+        "algorithm": "opencv-grid-valid-dedup-v2",
+        "candidate_cap_exceeded": false,
+        "candidates": [],
+        "checked_candidates": 1,
+        "config": {
+          "ambiguity_gap": 0.08,
+          "crossing_support": 0.6,
+          "line_occupancy": 0.45,
+          "max_area_fraction": 0.95,
+          "max_candidates": 32,
+          "max_line_residual": 4.0,
+          "max_side": 1536,
+          "min_area_fraction": 0.03,
+          "min_side": 90
+        },
+        "coordinate_convention": "display-oriented continuous pixel edges",
+        "detection_dimensions": [
+          900,
+          1014
+        ],
+        "detection_seconds": 0.06996710000385065,
+        "display_dimensions": [
+          900,
+          1014
+        ],
+        "mode": "automatic",
+        "reason": "insufficient_grid_evidence",
+        "resize_scale_xy": [
+          1.0,
+          1.0
+        ],
+        "schema_name": "sudoku-grid-detection",
+        "schema_version": 1,
+        "semantic_digit_orientation": "not_estimated; upright capture required",
+        "status": "not_found"
+      },
+      "old_status": "not_found"
+    }
+  ],
+  "seconds": 3.722894399994402
+}
