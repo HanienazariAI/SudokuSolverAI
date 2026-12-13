@@ -440,13 +440,90 @@ button.sudoku-cell:hover { background: var(--panel-raised); }
 .classic-layout .studio-controls {grid-area:controls;width:100%;min-width:0;gap:9px;}
 .classic-layout .number-pad button {aspect-ratio:auto;height:48px;font-size:19px;}
 .classic-layout .studio-controls > button {min-height:40px;width:100%;}
-.view-solver .studio-layout.smart-layout {align-items:start;}
-.smart-layout .studio-import {min-width:0;}
-.smart-layout .studio-upload {flex:none;min-height:220px;}
-.detected-board-panel img {display:block;width:100%;aspect-ratio:1;object-fit:contain;background:white;border-radius:8px;margin:10px 0;}
-.detected-board-panel h3 {font-size:14px;}
-.image-actions {display:flex;gap:8px;flex-wrap:wrap;}
-.image-actions button {flex:1;min-width:110px;}
+/* Smart AI uses the width inside the workspace card, including a narrower sidebar view. */
+.solver-studio { container-type: inline-size; }
+.view-solver .studio-layout.smart-layout {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+.smart-layout > * { min-width: 0; }
+.smart-layout .studio-import { display: flex; align-items: stretch; gap: 0; }
+.smart-layout .studio-upload { flex: none; min-height: 220px; }
+.smart-layout .studio-grid { justify-content: start; }
+.smart-layout .studio-grid-caption { flex-wrap: wrap; }
+.smart-layout .studio-controls { min-width: 0; }
+
+@container (min-width: 36.25rem) {
+  .view-solver .studio-layout.smart-layout {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+  .smart-layout .studio-import { grid-row: span 2; }
+}
+@container (min-width: 46.25rem) {
+  .view-solver .studio-layout.smart-layout {
+    grid-template-columns: minmax(0, 1.2fr) repeat(2, minmax(0, 1fr));
+  }
+  .smart-layout .studio-import { grid-row: auto; }
+}
+
+.orientation-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+.orientation-panel h3, .detected-board-panel h3 { font-size: 15px; }
+.orientation-preview {
+  justify-self: start;
+  max-width: 100%;
+  padding: 7px;
+  border: 1px solid var(--grid-box);
+  border-radius: 9px;
+  background: var(--bg);
+}
+.orientation-preview img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 17.5rem;
+  object-fit: contain;
+  border-radius: 4px;
+}
+.orientation-rotation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.orientation-panel button, .image-actions button {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.orientation-rotation button { padding-inline: 8px; }
+.orientation-panel .orientation-remove {
+  justify-self: start;
+  min-height: 32px;
+  text-align: left;
+}
+.orientation-instructions { color: var(--muted); line-height: 1.45; }
+.detected-board-panel img {
+  display: block;
+  width: min(100%, 18rem);
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: white;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+.image-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+@container (max-width: 16rem) {
+  .orientation-rotation, .image-actions { grid-template-columns: minmax(0, 1fr); }
+}
 @media(max-width:850px) {
  .view-solver .studio-layout.classic-layout {grid-template-columns:minmax(0,1fr);grid-template-areas:'level' 'board' 'controls';}
  .classic-layout .studio-import,.classic-layout .studio-difficulty {flex-wrap:wrap;gap:10px;}

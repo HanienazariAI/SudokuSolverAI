@@ -6,7 +6,7 @@
     "svm_sha256": "90df9a6eb3b65c1a057df961e4a7706f655f35657f6940d528c748a2efc9464b"
   },
   "parent_manifest_sha256": "f68f5de813c32d910cda68cfe3f2ee703cbb88d9d755947d0c2c5073687b1943",
-  "payload_sha256": "89f9bbfa6b68c08cbb68d4c29dd77ac22a20b37cf6effb0ea3873103b31ad32d",
+  "payload_sha256": "6fe0f262f5e7b75dac70e8ef0c4f8c023a7f76ff5c754f5755fb6f004a450afa",
   "policy": {
     "fallback_after": "not_found",
     "geometry": "observed enclosure and line grid",
@@ -14,13 +14,13 @@
     "recognition_memory_macos_available_bytes": 1610612736,
     "solver_confirmation": "all81_required"
   },
-  "product_version": "1.1.0",
+  "product_version": "1.1.1",
   "schema_name": "sudoku-product-release",
   "schema_version": 1,
   "sources": {
     "frontend/app/api/analyze/route.ts": "9396071632e24fd467b439a6ce098efc0c36431e653a3fa6c72f5b536448d6d0",
     "frontend/app/api/orientation/route.ts": "a608ba59d67378e7a352746da449728577906642f1ed5e5587b80383c81bc88d",
-    "frontend/app/sudoku-app.tsx": "5294228fc09ca4b885bced5bc49d3b48359d03ab665c925c8fbfe7e7621d27bd",
+    "frontend/app/sudoku-app.tsx": "8ee66647a9a2da8c33e2e5a35e05c2acb62e949c2b5bbe0925b11a2396974b55",
     "frontend/lib/image-upload.ts": "a7d4656555bc2d1765d81778b5aaba14cc4f3a1c5f02dc027188d47c58088047",
     "frontend/lib/stage7-backend.ts": "ff055190e26583516db38a4885456d7a928fe90dfc9579126ae4eb780e13439a",
     "frontend/package-lock.json": "3567d537810c63a386e190d9934f997006a7cdf3dfeddf13be3eb026a103ec04",

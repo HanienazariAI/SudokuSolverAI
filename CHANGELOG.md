@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1.1
+
+- Reflow the Smart AI workspace around available content width, keeping the Sudoku board square.
+- Show equal-width rotation controls, then separate confirmation, change-image and remove-image actions.
+- Show the orientation instructions and actual recognition status in the workspace.
+- Add a browser regression check for the release's orientation layout and live recognition flow.
+
 ## v1.1.0
 
 - Preview the canonical image and rotate it in lossless quarter-turns before starting recognition.

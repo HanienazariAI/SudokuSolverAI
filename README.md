@@ -120,7 +120,7 @@ At 1 GiB the cold worker would have only 256 MiB above the 768 MiB reserve, belo
 ## Use Smart AI
 
 1. Upload a JPEG, PNG or WebP up to 5 MB, or choose **Try sample image**.
-2. Check the preview and use **Rotate left** or **Rotate right** if needed. Select **Confirm Orientation & Recognize**.
+2. Check the preview and use **90° left** or **90° right** if needed. Select **Confirm direction & recognize**.
 3. Review the detected board and cell evidence, including the blanks and flagged cells. Edit any incorrect cell.
 4. Confirm all 81 cells, then select **Solve Puzzle**. View the verified solution and its explanation.
 

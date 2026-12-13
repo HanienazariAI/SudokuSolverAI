@@ -444,18 +444,32 @@ export default function SudokuApp() {
           <p>{recognition.geometryPath?.startsWith("observed_") ? "Adaptive Grid Recovery" : "Standard detector"}</p>
           {recognition.detectedBoardUrl ? <img src={recognition.detectedBoardUrl} alt="Actual detected board, perspective corrected from your photo" /> : <p>The board preview is unavailable for this saved response. No reconstructed image is substituted.</p>}
           <div className="image-actions"><button className="secondary-button" disabled={!!pending} onClick={()=>fileInput.current?.click()}>Change Image</button><button className="secondary-button" disabled={!!pending} onClick={removeImage}>Remove Image</button></div>
-        </section> : orientation ? <section className="detected-board-panel">
-          <h3>Image orientation</h3>
-          {orientationUrl ? <img src={orientationUrl} alt="Image preview in recognition orientation" /> :
-            <p role="status">{previewError || "Preparing preview…"}</p>}
-          <div className="image-actions">
-            <button type="button" className="secondary-button" disabled={!!pending || !orientationUrl} onClick={() => rotateImage(-90)}><RotateCcw size={15} /> Rotate left</button>
-            <button type="button" className="secondary-button" disabled={!!pending || !orientationUrl} onClick={() => rotateImage(90)}><RotateCw size={15} /> Rotate right</button>
-            {previewError && <button type="button" className="secondary-button" onClick={() => {setPreviewError(null); retryPreview(n => n+1);}}>Retry preview</button>}
-            <button type="button" className="primary-button" disabled={!!pending || !orientationUrl} onClick={() => void recognizeOrientedImage()}>Confirm Orientation &amp; Recognize</button>
-            <button type="button" className="secondary-button" disabled={!!pending} onClick={() => fileInput.current?.click()}>Change Image</button>
-            <button type="button" className="secondary-button" onClick={removeImage}>Remove Image</button>
+        </section> : orientation ? <section className="orientation-panel" aria-labelledby="orientation-heading">
+          <h3 id="orientation-heading">Check image orientation</h3>
+          {orientationUrl ? (
+            <div className="orientation-preview">
+              <img src={orientationUrl} alt="Image preview in recognition orientation" />
+            </div>
+          ) : (
+            <p role={previewError ? "alert" : "status"}>{previewError || "Preparing preview…"}</p>
+          )}
+          <div className="orientation-rotation" role="group" aria-label="Rotate image">
+            <button type="button" className="secondary-button" disabled={!!pending || !orientationUrl} onClick={() => rotateImage(-90)}>
+              <RotateCcw size={15} /> <span>90° left</span>
+            </button>
+            <button type="button" className="secondary-button" disabled={!!pending || !orientationUrl} onClick={() => rotateImage(90)}>
+              <RotateCw size={15} /> <span>90° right</span>
+            </button>
           </div>
+          {previewError && <button type="button" className="secondary-button" onClick={() => {setPreviewError(null); retryPreview(n => n+1);}}>Retry preview</button>}
+          <button type="button" className="primary-button" disabled={!!pending || !orientationUrl} onClick={() => void recognizeOrientedImage()}>
+            Confirm direction &amp; recognize
+          </button>
+          <button type="button" className="secondary-button" disabled={!!pending} onClick={() => fileInput.current?.click()}>
+            Change image
+          </button>
+          <button type="button" className="text-button orientation-remove" onClick={removeImage}>Remove image</button>
+          <p className="orientation-instructions">Direction confirmation does not confirm the 81 cells. Review the entire board after recognition.</p>
         </section> : <>
         <button type="button" className={`upload-zone studio-upload ${dragging ? "dragging" : ""}`} disabled={!!pending}
           onClick={() => fileInput.current?.click()}
@@ -512,8 +526,13 @@ export default function SudokuApp() {
         <button className="secondary-button studio-settings" onClick={() => setSettings(true)}><Settings2 size={18} /> Settings</button>
       </aside>
     </div>
-    {pending === "upload" && <p className="notice studio-notice" role="status">Detecting the grid and reading digits. No solving starts before your confirmation.</p>}
-    {message && <p className={`notice studio-notice ${message.type}`} role={message.type === "error" ? "alert" : "status"}>{message.text}</p>}
+    {pending === "upload" ? (
+      <p className="notice studio-notice" role="status">Detecting the grid and reading digits. No solving starts before your confirmation.</p>
+    ) : message ? (
+      <p className={`notice studio-notice ${message.type}`} role={message.type === "error" ? "alert" : "status"}>{message.text}</p>
+    ) : orientation && (
+      <p className="notice studio-notice review" role="status">Check image orientation, then confirm to start recognition. OCR has not started.</p>
+    )}
   </section>;
 
   const archive = history.length ? <div className="archive-list">
