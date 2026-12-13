@@ -33,7 +33,10 @@ export type Recognition = {
   baselineBoard?: Board;
   displayUrl?: string;
   detectedBoardUrl?: string;
-  cells?: Array<{index:number;prediction:number;state:string;review:boolean;cropUrl:string;primary?:number;ocr?:{prediction:number;reason:string;raw:Array<{text:string;score:number}>}|null;routing?:string[];reviewGroup?:number[];decision?:{reason:string};scores?:unknown}>;
+  geometryPath?: "standard" | "observed_local_grid" | "observed_global_grid";
+  orientation?: unknown;
+  geometryEvidence?: unknown;
+  cells?: Array<{index:number;prediction:number;state:string;review:boolean;cropUrl:string;cropSha256?:string;primary?:number;ocr?:{prediction:number;reason:string;raw:Array<{text:string;score:number}>}|null;routing?:string[];reviewGroup?:number[];decision?:{reason:string};scores?:unknown}>;
   provenance?: unknown;
   timings?: Record<string,number>;
   execution?: Record<string,unknown>;

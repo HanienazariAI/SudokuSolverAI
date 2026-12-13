@@ -12,4 +12,9 @@ def runtime_module():
     else:raise ValueError('Architecture selector must be group, group-v1 or baseline')
     return runtime
 
-def pipeline():return runtime_module().Pipeline()
+def pipeline():
+    runtime = runtime_module()
+    if runtime.VERSION == 'recognition-group-ink-ocr-gridfix-v2':
+        from src.product_recognition import Pipeline
+        return Pipeline()
+    return runtime.Pipeline()

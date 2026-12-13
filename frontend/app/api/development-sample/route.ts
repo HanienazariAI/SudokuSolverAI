@@ -11,5 +11,10 @@ export async function GET() {
       return new Response(data,{headers:{"Content-Type":"image/jpeg","Cache-Control":"no-store"}});
     } catch { /* Try monorepo parent when Next's cwd is frontend/. */ }
   }
-  return new Response("Approved development photo is not available locally; upload your own photo.",{status:404});
+  const bundled = "examples/synthetic/002e64ecbda8a71b64f6074333a4d16466e79f2e5235fff93c1c511b52d6236a__v00_clean__roboto.png";
+  for (const root of [process.cwd(), resolve(process.cwd(), "..")]) {
+    const data = await readFile(resolve(root, bundled)).catch(() => null);
+    if (data) return new Response(data, { headers: { "Content-Type": "image/png", "Cache-Control": "no-store" } });
+  }
+  return new Response("Sample image is not available locally.", { status: 404 });
 }

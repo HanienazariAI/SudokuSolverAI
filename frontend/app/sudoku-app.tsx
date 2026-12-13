@@ -4,7 +4,7 @@ import CellAnalysis from "./cell-analysis";
 import {
   Activity, ArrowLeft, ArrowRight, BrainCircuit, Check, CheckCircle2, ChevronDown, ChevronLeft,
   ChevronRight, Clock3, CloudUpload, FileImage, Focus, Grid2X2, History, Info, Keyboard, Layers3, LayoutDashboard,
-  Lightbulb, Moon, Play, ScanLine, Settings2, Sparkles, Sun, Trash2, Trophy, X,
+  Lightbulb, Moon, Play, RotateCcw, RotateCw, ScanLine, Settings2, Sparkles, Sun, Trash2, Trophy, X,
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import type { ChangeEvent, DragEvent, KeyboardEvent, ReactNode } from "react";
@@ -146,6 +146,51 @@ export default function SudokuApp() {
   const [variant, setVariant] = useState<PuzzleVariant>("standard");
   const [reviewCells, setReviewCells] = useState<number[]>([]);
   const [recognition, setRecognition] = useState<Recognition | null>(null);
+  const [orientation, setOrientation] = useState<{ file: File; angle: number } | null>(null);
+  const [previewImage, setPreviewImage] = useState<{ selection: NonNullable<typeof orientation>; url: string } | null>(null);
+  const orientationUrl = previewImage?.selection === orientation ? previewImage?.url : null;
+  const [previewError, setPreviewError] = useState<string | null>(null);
+  const [previewAttempt, retryPreview] = useState(0);
+  const imageRequest = useRef<AbortController | null>(null);
+
+  useEffect(() => {
+    if (!orientation) return;
+    const selection = orientation;
+    const controller = new AbortController();
+    const form = new FormData();
+    form.set("image", orientation.file);
+    form.set("rotation", String(orientation.angle));
+    let url: string | undefined;
+    async function preview() {
+      try {
+        const response = await fetch("/api/orientation", { method: "POST", body: form, signal: controller.signal });
+        if (!response.ok) throw new Error((await response.json()).error || "The preview is unavailable.");
+        const image = await response.blob();
+        if (controller.signal.aborted) return;
+        url = URL.createObjectURL(image);
+        setPreviewImage({ selection, url });
+      } catch (error) {
+        if (!controller.signal.aborted) setPreviewError(error instanceof Error ? error.message : "The preview is unavailable.");
+      }
+    }
+    void preview();
+    return () => {
+      controller.abort();
+      if (url) URL.revokeObjectURL(url);
+    };
+  }, [orientation, previewAttempt]);
+
+  function clearImageDraft() {
+    if (imageRequest.current) {
+      imageRequest.current.abort();
+      imageRequest.current = null;
+      awaitingRequest.current = false;
+      setPending(current => current === "upload" ? null : current);
+    }
+    setOrientation(null);
+    setPreviewImage(null);
+    setPreviewError(null);
+  }
   const [game,setGame]=useState<{givens:Board;answer:Board;level:Difficulty;started:number}|null>(null);
   const [checkGame,setCheckGame]=useState(false);
   function newGame(level:Difficulty) {
@@ -209,6 +254,7 @@ export default function SudokuApp() {
   }
 
   function loadPuzzle(puzzle: Board, level: PuzzleDifficulty) {
+    clearImageDraft();
     setGame(null); setCheckGame(false);
     setBoard([...puzzle]);
     setDifficulty(level);
@@ -286,23 +332,57 @@ export default function SudokuApp() {
       setMessage({ type: "error", from: "upload", text: "Choose a JPG, PNG, or WebP image no larger than 5 MB." });
       return;
     }
+    loadPuzzle(EMPTY_BOARD, "Custom");
+    setResult(null);
+    if (file) {
+      setOrientation({ file, angle: 0 });
+      return;
+    }
+    const controller = new AbortController();
+    imageRequest.current = controller;
+    try {
+      const sample = await fetch("/api/development-sample", { signal: controller.signal });
+      if (!sample.ok) throw new Error("The sample image could not be loaded.");
+      const image = await sample.blob();
+      if (controller.signal.aborted) return;
+      imageRequest.current = null;
+      setOrientation({ file: new File([image], "sudoku-sample", { type: image.type }), angle: 0 });
+    } catch (error) {
+      if (!controller.signal.aborted) setMessage({
+        type: "error", from: "upload", text: error instanceof Error ? error.message : "The sample is unavailable.",
+      });
+    }
+  }
+
+  function removeImage() {
+    loadPuzzle(EMPTY_BOARD, "Custom");
+    setResult(null);
+  }
+
+  function rotateImage(delta: number) {
+    if (!orientation || pending) return;
+    setPreviewImage(null);
+    setPreviewError(null);
+    setConfirmed(false);
+    setResult(null);
+    setOrientation({ ...orientation, angle: (orientation.angle + delta + 360) % 360 });
+  }
+
+  async function recognizeOrientedImage() {
+    if (!orientation || !orientationUrl || awaitingRequest.current) return;
+    const controller = new AbortController();
+    imageRequest.current = controller;
     awaitingRequest.current = true;
     setPending("upload");
-    uploadStarted.current = performance.now();
-    setConfirmed(false); setRecognition(null); runEvidence.current=null; setReviewCells([]); setImageOrigin(undefined); setBoard([...EMPTY_BOARD]);
     setMessage(null);
+    uploadStarted.current = performance.now();
     try {
-      let input = file;
-      if (!input) {
-        const sample = await fetch("/api/development-sample");
-        if (!sample.ok) throw new Error("The sample image could not be loaded.");
-        input = new File([await sample.blob()], "challenge-sudoku-sample.jpg", { type: "image/jpeg" });
-      }
       const form = new FormData();
-      form.set("image", input);
-      form.set("mode", mode);
-      const response = await fetch("/api/analyze", { method: "POST", body: form });
+      form.set("image", orientation.file);
+      form.set("rotation", String(orientation.angle));
+      const response = await fetch("/api/analyze", { method: "POST", body: form, signal: controller.signal });
       const data = await response.json();
+      if (controller.signal.aborted) return;
       if (!response.ok) throw new Error(data.error || "The puzzle image could not be read.");
       const recognition = data.recognition as Recognition;
       loadPuzzle(recognition.board, "Custom");
@@ -314,10 +394,15 @@ export default function SudokuApp() {
       setSelected(recognition.uncertain[0] ?? Math.max(0, recognition.board.indexOf(0)));
       setMessage({type:"review",from:"upload",text:`${data.review} Recognition: ${formatTime(performance.now()-uploadStarted.current)}.`});
     } catch (error) {
-      setMessage({ type: "error", from: "upload", text: error instanceof Error ? error.message : "The image service could not be reached." });
+      if (!controller.signal.aborted) setMessage({
+        type: "error", from: "upload", text: error instanceof Error ? error.message : "The image service could not be reached.",
+      });
     } finally {
-      awaitingRequest.current = false;
-      setPending(null);
+      if (imageRequest.current === controller) {
+        imageRequest.current = null;
+        awaitingRequest.current = false;
+        setPending(null);
+      }
     }
   }
 
@@ -356,8 +441,21 @@ export default function SudokuApp() {
         {mode === "smart" && <>
         <input ref={fileInput} type="file" accept="image/jpeg,image/png,image/webp" onChange={handleFileChange} hidden />
         {recognition ? <section className="detected-board-panel"><h3>Detected Sudoku Image</h3>
+          <p>{recognition.geometryPath?.startsWith("observed_") ? "Adaptive Grid Recovery" : "Standard detector"}</p>
           {recognition.detectedBoardUrl ? <img src={recognition.detectedBoardUrl} alt="Actual detected board, perspective corrected from your photo" /> : <p>The board preview is unavailable for this saved response. No reconstructed image is substituted.</p>}
-          <div className="image-actions"><button className="secondary-button" disabled={!!pending} onClick={()=>fileInput.current?.click()}>Change Image</button><button className="secondary-button" disabled={!!pending} onClick={()=>loadPuzzle(EMPTY_BOARD,"Custom")}>Remove Image</button></div>
+          <div className="image-actions"><button className="secondary-button" disabled={!!pending} onClick={()=>fileInput.current?.click()}>Change Image</button><button className="secondary-button" disabled={!!pending} onClick={removeImage}>Remove Image</button></div>
+        </section> : orientation ? <section className="detected-board-panel">
+          <h3>Image orientation</h3>
+          {orientationUrl ? <img src={orientationUrl} alt="Image preview in recognition orientation" /> :
+            <p role="status">{previewError || "Preparing preview…"}</p>}
+          <div className="image-actions">
+            <button type="button" className="secondary-button" disabled={!!pending || !orientationUrl} onClick={() => rotateImage(-90)}><RotateCcw size={15} /> Rotate left</button>
+            <button type="button" className="secondary-button" disabled={!!pending || !orientationUrl} onClick={() => rotateImage(90)}><RotateCw size={15} /> Rotate right</button>
+            {previewError && <button type="button" className="secondary-button" onClick={() => {setPreviewError(null); retryPreview(n => n+1);}}>Retry preview</button>}
+            <button type="button" className="primary-button" disabled={!!pending || !orientationUrl} onClick={() => void recognizeOrientedImage()}>Confirm Orientation &amp; Recognize</button>
+            <button type="button" className="secondary-button" disabled={!!pending} onClick={() => fileInput.current?.click()}>Change Image</button>
+            <button type="button" className="secondary-button" onClick={removeImage}>Remove Image</button>
+          </div>
         </section> : <>
         <button type="button" className={`upload-zone studio-upload ${dragging ? "dragging" : ""}`} disabled={!!pending}
           onClick={() => fileInput.current?.click()}
@@ -600,9 +698,9 @@ export default function SudokuApp() {
               <div className="brain-art about-brain" role="img" aria-label="Brain illustration in cream and burgundy" />
             </div>
             <div className="algorithm-grid">
-              <section><h3>OpenCV</h3><p>Detect the board, correct perspective and extract cells.</p></section>
+              <section><h3>OpenCV</h3><p>Confirm the image orientation, then detect the board and extract its cells. Adaptive Grid Recovery can use visible internal lines when standard detection finds no grid.</p></section>
               <section><h3>HOG + SVM</h3><p>The primary digit recognizer, running on CPU.</p></section>
-              <section><h3>EasyOCR & Ink-OCR</h3><p>Selective backup recognition with conservative decisions and human review.</p></section>
+              <section><h3>EasyOCR & Group-based Fusion</h3><p>Selective backup recognition with conservative decisions. Review all 81 cells before solving.</p></section>
               <section><h3>MRV & Backtracking</h3><p>Verify uniqueness and explain real deductions and search steps.</p></section>
             </div>
             <div className="about-facts"><span>12,000 synthetic images</span><span>972,000 labeled cells</span><span>CPU-only</span><span>Human-in-the-loop</span><span>Step-by-step explanations</span></div>

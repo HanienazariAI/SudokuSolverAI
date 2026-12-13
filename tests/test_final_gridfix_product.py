@@ -15,26 +15,12 @@ class FinalGridfixProductTests(unittest.TestCase):
         expected=expected.replace('if any(iou(q,old) > .85 for old in checked):','if any(iou(q,old) > .85 for old in accepted):')
         expected=expected.replace("if evidence['valid']:\n                edges", "if evidence['valid']:\n                accepted.append(q)\n                edges")
         self.assertEqual(current,expected)
-        oldapi=(ROOT/'src/stage7_api.py').read_text();newapi=(ROOT/'src/stage7_final_api.py').read_text()
-        # The product API also accepts the release branch. Compare everything outside its startup guard.
-        guard_start = '    import subprocess\n'
-        guard_end = "    for key in ('OMP_NUM_THREADS'"
-        def without_branch_guard(api):
-            return api[:api.index(guard_start)] + api[api.index(guard_end):]
-
-        expected_api = oldapi.replace('src.recognition_selection', 'src.final_recognition_selection')
-        # The HTTP contract starts after the product-only recognition supervisor.
-        start = '\ndef request_id('
-        cleanup_start = '                path = urlsplit(self.path).path\n'
-        cleanup_end = '                self._json(200, result)\n'
-        original_dispatch = next(line for line in expected_api.splitlines(keepends=True)
-                                 if 'result=dispatch(service,' in line)
-        contract = newapi[newapi.index(start):]
-        contract = (contract[:contract.index(cleanup_start)] + original_dispatch
-                    + contract[contract.index(cleanup_end) + len(cleanup_end):])
-        self.assertEqual(without_branch_guard(contract),
-                         without_branch_guard(expected_api[expected_api.index(start):]))
-        self.assertIn("('main', 'experiment/ocr-improvement')", newapi)
+        oldapi=(ROOT/'src/stage7_api.py').read_text()
+        newapi=(ROOT/'src/stage7_final_api.py').read_text()
+        start = "    if path in (PREFIX+'/solve',PREFIX+'/manual'):"
+        end = '\n\ndef handler('
+        self.assertEqual(newapi[newapi.index(start):newapi.index(end)],
+                         oldapi[oldapi.index(start):oldapi.index(end)])
 
     def test_recognition_preflight_rejects_low_memory_and_kernel_pressure(self):
         worker = api.PersistentRecognition()

@@ -17,7 +17,7 @@
     "svm_sha256": "90df9a6eb3b65c1a057df961e4a7706f655f35657f6940d528c748a2efc9464b"
   },
   "parent_manifest_sha256": "b2291798b0d04d6d87b7b820948dacb0c25a69d24c4a6444922125c7c041eebf",
-  "payload_sha256": "ef33d0a35bef66a9831d86941bad1e165f9e150649cea0649ed67a334c9262cd",
+  "payload_sha256": "27629c303b37b55aa953ae84b32e35b874b1a29ac59272df1c5832dbe9a3909a",
   "policy": {
     "adaptive_preprocessing": false,
     "architecture": "recognition-group-ink-ocr-gridfix-v2",
@@ -87,10 +87,10 @@
   "schema_name": "sudoku-recognition-architecture",
   "schema_version": 1,
   "sources": {
-    "src/final_recognition_selection.py": "27268c2be5adbdf2a31a709aef6ca5a06cf77c5a1d84ba84461917387027eba6",
+    "src/final_recognition_selection.py": "af546c27c39fe578c8a15cd45592920361db111fd5ef8c962df36926ecc2948f",
     "src/grid_detection_v2.py": "13774366a782619a1119267ba9ab2ff0889114f5e5e57489946264ad3794ff9d",
     "src/group_gridfix_runtime.py": "af25ea864c01c8b8aeb6b94c5576103170e4fb1776d55c4de46610baa3ed2c80",
-    "src/stage7_final_api.py": "1377dc20b56b63cbf00c0e9cbb740635d705c419269859c47b0fae75dc206d36"
+    "src/stage7_final_api.py": "0ceed8f024eb2cc7312b9f68d9d3ab5df68dbc0b28d95828cf67c40167acea23"
   },
   "versions": {
     "easyocr": "1.7.2",

@@ -1,5 +1,6 @@
 /** Explicit approved versions; never trust a caller-supplied model identity. */
 export const recognitionIdentities: Record<string,string> = {
+ 'recognition-group-ink-ocr-gridfix-v2.1':'a959f4398031f1b8302274506cbf0df3081e31d3af1c26398cf196d358c0eaec',
  'recognition-group-ink-ocr-gridfix-v2':'e161677fb8a76aaf4fd64f5c8c8838c93a5507d830c517e740ddd9e2dada261d',
  'recognition-ink-ocr-v1':'3a429c65dadc647313a394015a27fb7f81ac4106e1aebf6191bc83a2e5e1f5c4',
  'recognition-group-ink-ocr-v1':'b2291798b0d04d6d87b7b820948dacb0c25a69d24c4a6444922125c7c041eebf',

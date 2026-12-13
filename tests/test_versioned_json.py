@@ -37,3 +37,15 @@ class HashTests(TestCase):
             with self.assertRaises(ValueError):j.write(p,{'x':2})
             self.assertEqual(before,p.read_bytes());p.write_text('{"x":1,"x":2}')
             with self.assertRaises(ValueError):j.read(p)
+    def test_verified_payload_can_be_resealed_without_reserved_fields(self):
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / 'source.json'
+            record = j.write(path, {'result': {'status': 'verified'}})
+            verified = j.read(path)
+            with self.assertRaisesRegex(ValueError, 'Reserved envelope'):
+                j.seal(verified)
+            payload = {key: value for key, value in verified.items()
+                       if key not in ('hash_format', 'payload_sha256')}
+            new_path = Path(folder) / 'replay.json'
+            self.assertEqual(j.write(new_path, payload), record)
+            self.assertEqual(j.read(new_path), record)

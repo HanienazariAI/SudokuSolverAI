@@ -58,12 +58,36 @@ def release_unused_allocations():
 def _recognition_worker(connection):
     from src.final_recognition_selection import pipeline as selected_pipeline
     from src.input_compatibility import recognize_compatible,ImageInputError
-    pipeline=selected_pipeline()
+    from src.image_orientation import canonicalize
+    pipeline = None
     while True:
-        try:data=connection.recv_bytes()
+        try:
+            angle, preview = connection.recv()
+            data = connection.recv_bytes()
         except EOFError:break
         try:
-            reply = ('ok', recognize_compatible(pipeline, data))
+            if preview:
+                canonical, _ = canonicalize(data, angle, preview=True)
+                reply = ('ok', ({}, {'orientation.png': canonical}))
+                del canonical
+            else:
+                if pipeline is None:
+                    pipeline = selected_pipeline()
+                if angle is None:
+                    result, assets = recognize_compatible(pipeline, data)
+                else:
+                    canonical, metadata = canonicalize(data, angle)
+                    result, assets = pipeline.recognize(canonical)
+                    del canonical
+                    result['image']['image_sha256'] = metadata['original_sha256']
+                    result['image']['pipeline_input_sha256'] = metadata['pipeline_input_sha256']
+                    result['input_compatibility'] = metadata
+                    del metadata
+                # A full-resolution preview decode belongs inside the memory-gated worker.
+                from src.board_preview import add_board_preview
+                add_board_preview(result, assets)
+                reply = ('ok', (result, assets))
+                del result, assets
         except ImageInputError as ex:
             reply = ('input_error', {'code': ex.code, 'message': str(ex)})
         except (ValueError, OSError, SyntaxError):
@@ -90,11 +114,11 @@ class PersistentRecognition:
             if self.process.is_alive():self.process.terminate();self.process.join(1)
             if self.process.is_alive():self.process.kill();self.process.join()
             self.process.close();self.process=None
-    def __call__(self,data):
+    def __call__(self,data,angle=None,*,preview=False):
         if not self._inflight.acquire(blocking=False):raise APIError('busy','One recognition request is already running; retry when it finishes',503)
-        try:return self._call(data)
+        try:return self._call(data,angle,preview)
         finally:self._inflight.release()
-    def _call(self,data):
+    def _call(self,data,angle,preview):
         from src import svm_memory_benchmark as safety
         sample = safety.system_sample()
         pressure = macos_memory_pressure()
@@ -136,6 +160,7 @@ class PersistentRecognition:
             # Available memory already excludes the warm worker's resident models.
             cap = min(2 * GiB, max(peak_rss, peak_private) + initial_available - reserve)
             gate = safety.Safety(cap, reserve, 60)
+            self.connection.send((angle,preview))
             self.connection.send_bytes(data)
             while not self.connection.poll(.05):
                 if not self.process.is_alive():raise APIError('recognition_failed','Recognition worker stopped',500)
@@ -189,7 +214,7 @@ def request_id(value):
     return value
 
 def dispatch(service,path,content_type,body):
-    if path==PREFIX+'/recognize':
+    if path in (PREFIX+'/recognize', PREFIX+'/orientation'):
         if not content_type.lower().startswith('multipart/form-data;'):raise APIError('unsupported_media','Expected multipart image upload',415)
         if '\r' in content_type or '\n' in content_type:raise APIError('invalid_multipart','Invalid content type',400)
         msg=BytesParser(policy=policy.default).parsebytes(('Content-Type: '+content_type+'\r\nMIME-Version: 1.0\r\n\r\n').encode()+body)
@@ -197,12 +222,20 @@ def dispatch(service,path,content_type,body):
         fields={}
         for part in msg.iter_parts():
             name=part.get_param('name',header='content-disposition')
-            if name not in ('image','request_id') or name in fields or part.is_multipart():raise APIError('invalid_multipart','Unknown or duplicate field',400)
+            if name not in ('image','request_id','rotation') or name in fields or part.is_multipart():raise APIError('invalid_multipart','Unknown or duplicate field',400)
             fields[name]=part.get_payload(decode=True)
         if not fields.get('image'):raise APIError('missing_image','Exactly one image is required')
         try:rid=request_id(fields['request_id'].decode('utf-8')) if 'request_id' in fields else None
         except UnicodeDecodeError:raise APIError('invalid_request_id','Invalid UTF8 request ID')
-        return service.recognize(fields['image'],rid)
+        raw_angle = fields.get('rotation')
+        if raw_angle is not None and raw_angle not in (b'0', b'90', b'180', b'270'):
+            raise APIError('invalid_rotation', 'Rotation must be 0, 90, 180, or 270 degrees clockwise')
+        angle = int(raw_angle) if raw_angle is not None else None
+        if path == PREFIX + '/orientation':
+            return service.orientation_preview(fields['image'], 0 if angle is None else angle)
+        if angle is None:
+            return service.recognize(fields['image'],rid)
+        return service.recognize(fields['image'],rid,angle)
     if path in (PREFIX+'/solve',PREFIX+'/manual'):
         if content_type.split(';')[0].strip().lower()!='application/json':raise APIError('unsupported_media','Expected application/json',415)
         if len(body)>65536:raise APIError('json_too_large','JSON exceeds64KiB',413)
@@ -262,9 +295,13 @@ def handler(service,origin=None):
                     result = dispatch(service, path, self.headers.get('Content-Type', ''), body)
                 finally:
                     del body
-                    if path == PREFIX + '/recognize':
+                    if path in (PREFIX + '/recognize', PREFIX + '/orientation'):
                         release_unused_allocations()
-                self._json(200, result)
+                if isinstance(result, bytes):
+                    self._headers(200, 'image/png', len(result))
+                    self.wfile.write(result)
+                else:
+                    self._json(200, result)
             except APIError as ex:self._json(ex.status,{'error':{'code':ex.code,'message':str(ex)}})
             except (TimeoutError,ConnectionError):self.close_connection=True
             except Exception:
@@ -280,13 +317,15 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--port',type=int,default=8765);p.add_argument('--allow-origin');a=p.parse_args()
     if not 1024<=a.port<=65535:p.error('Use an unprivileged port1024..65535')
     if a.allow_origin and not re.fullmatch(r'https?://(localhost|127\.0\.0\.1)(:\d+)?',a.allow_origin):p.error('Only an explicit loopback frontend origin is supported')
-    import subprocess
-    branch = subprocess.check_output(['git', 'branch', '--show-current'], cwd=ROOT, text=True).strip()
-    if branch not in ('main', 'experiment/ocr-improvement'):
-        raise ValueError('Run the product from main or experiment/ocr-improvement')
     for key in ('OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS'):os.environ[key]='2'
     from src.final_recognition_selection import runtime_module
-    runtime=runtime_module();runtime.verify_freeze();recognizer=PersistentRecognition();service=Service(ROOT/'artifacts/stage7-runtime-v1',recognizer)
+    runtime = runtime_module()
+    if runtime.VERSION == 'recognition-group-ink-ocr-gridfix-v2':
+        from src.product_recognition import verify_freeze
+        verify_freeze()
+    else:
+        runtime.verify_freeze()
+    recognizer=PersistentRecognition();service=Service(ROOT/'artifacts/stage7-runtime-v1',recognizer)
     server=ThreadingHTTPServer(('127.0.0.1',a.port),handler(service,a.allow_origin));server.daemon_threads=True
     print(f'STAGE7 READY http://127.0.0.1:{a.port}{PREFIX} (local API; no evaluation starts)',flush=True)
     try:server.serve_forever()

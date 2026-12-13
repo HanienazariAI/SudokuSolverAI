@@ -16,5 +16,9 @@ export async function readImageUpload(request: Request) {
   if (image.size > MAX_IMAGE_SIZE) {
     throw new RequestError("Choose an image no larger than 5 MB.", 413);
   }
-  return { image, mode: form?.get("mode") };
+  const rotation = form?.get("rotation");
+  if (rotation != null && !["0", "90", "180", "270"].some(angle => angle === rotation)) {
+    throw new RequestError("Choose a rotation of 0, 90, 180, or 270 degrees.", 422);
+  }
+  return { image, mode: form?.get("mode"), rotation: typeof rotation === "string" ? rotation : undefined };
 }

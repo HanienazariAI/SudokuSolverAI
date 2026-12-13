@@ -1,0 +1,49 @@
+{
+  "architecture_version": "recognition-group-ink-ocr-gridfix-v2.1",
+  "hash_format": "json-string-keys-v2",
+  "models": {
+    "ocr_sha256": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8",
+    "svm_sha256": "90df9a6eb3b65c1a057df961e4a7706f655f35657f6940d528c748a2efc9464b"
+  },
+  "parent_manifest_sha256": "f68f5de813c32d910cda68cfe3f2ee703cbb88d9d755947d0c2c5073687b1943",
+  "payload_sha256": "89f9bbfa6b68c08cbb68d4c29dd77ac22a20b37cf6effb0ea3873103b31ad32d",
+  "policy": {
+    "fallback_after": "not_found",
+    "geometry": "observed enclosure and line grid",
+    "orientation": "EXIF once then explicit lossless quarter-turn",
+    "recognition_memory_macos_available_bytes": 1610612736,
+    "solver_confirmation": "all81_required"
+  },
+  "product_version": "1.1.0",
+  "schema_name": "sudoku-product-release",
+  "schema_version": 1,
+  "sources": {
+    "frontend/app/api/analyze/route.ts": "9396071632e24fd467b439a6ce098efc0c36431e653a3fa6c72f5b536448d6d0",
+    "frontend/app/api/orientation/route.ts": "a608ba59d67378e7a352746da449728577906642f1ed5e5587b80383c81bc88d",
+    "frontend/app/sudoku-app.tsx": "5294228fc09ca4b885bced5bc49d3b48359d03ab665c925c8fbfe7e7621d27bd",
+    "frontend/lib/image-upload.ts": "a7d4656555bc2d1765d81778b5aaba14cc4f3a1c5f02dc027188d47c58088047",
+    "frontend/lib/stage7-backend.ts": "ff055190e26583516db38a4885456d7a928fe90dfc9579126ae4eb780e13439a",
+    "frontend/package-lock.json": "3567d537810c63a386e190d9934f997006a7cdf3dfeddf13be3eb026a103ec04",
+    "requirements-stage5.txt": "b20f0cbb1cfa68683d3a04d8e96f727ca6c4c223eddaa066f7a67c54e0ac9e9a",
+    "src/adaptive_grid_recovery.py": "7ca2d10848cc35a87eea71c701e18d53d6a43c8a2acaa37e2139c838bbec4708",
+    "src/board_preview.py": "565e34d6cffbb4b2fd6b856fd96ec8428b397742c05cd0320381efdad4f4f46a",
+    "src/crop_policy.py": "87e717da793f401dd007928442de25dc67e4afaeb79c6526ed8d7c81eee8fba7",
+    "src/image_orientation.py": "d31b8111ffa76f3c9e049d7d42dde60b507c01ff856826f6de67ac43a99f9f87",
+    "src/input_compatibility.py": "e4731db651a70a242d3726c5459609aa161e5bd4b3cd600e3dbef2dd38fe5773",
+    "src/mrv_worker.py": "fcf36ff3a14bab0a361d6f6acf2dc5b4a2da7748bf9ad4e5d7f7b01616da75fe",
+    "src/product_recognition.py": "b8891f40d4e73845603ad164010f5a49671045d1d97e19eba7dd6998b6074833",
+    "src/profile_sudoku.py": "1513284867e4a3b6f863705c30c0dd7a6c4def284c124cead6cda21ba83dc1fc",
+    "src/solution_explanation.py": "9170d93e1e3836bbb2601d43b03bad22847742bc062d9526040aba77fe2f1f6d",
+    "src/stage7_service.py": "a99ac664fbd45203ac5259976ffd6c27789cfccd7137c8b07b839373753c4a04"
+  },
+  "versions": {
+    "easyocr": "1.7.2",
+    "numpy": "2.4.6",
+    "opencv-python-headless": "4.13.0.92",
+    "pillow": "10.4.0",
+    "psutil": "7.0.0",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.7.2",
+    "torch": "2.9.1+cpu"
+  }
+}

@@ -103,11 +103,17 @@ class Service:
                   'review':{'required':True,'scope':'all81'}}
         j.write(self._folder(token)/'snapshot.json',{'response':response,'assets':{}})
         return {'recognition_id':token,'entry_kind':'manual_entry','model_inference':False}
-    def recognize(self,data,request_id=None):
+    def orientation_preview(self, data, angle):
+        _, assets = self.recognizer(data, angle, preview=True)
+        return assets['orientation.png']
+
+    def recognize(self,data,request_id=None,angle=None):
         if len(data)>20*1024**2:raise APIError('image_too_large','Image exceeds20MiB',413)
-        result,assets=self.recognizer(data);token=uuid.uuid4().hex;folder=self._folder(token)
-        from src.board_preview import add_board_preview
-        add_board_preview(result,assets)
+        result,assets=self.recognizer(data) if angle is None else self.recognizer(data,angle)
+        token=uuid.uuid4().hex;folder=self._folder(token)
+        if 'detected.png' not in assets:
+            from src.board_preview import add_board_preview
+            add_board_preview(result,assets)
         result.update(recognition_id=token,request_id=request_id)
         asset_hashes={}
         for name,content in assets.items():
@@ -117,6 +123,7 @@ class Service:
             asset_hashes[name]=hashlib.sha256(content).hexdigest()
         for cell in result['cells']:
             cell['crop_url']=f'/api/v1/sudoku/recognitions/{token}/assets/'+cell['crop_asset']
+            cell['crop_sha256'] = asset_hashes[cell['crop_asset']]
         result['display_url']=f'/api/v1/sudoku/recognitions/{token}/assets/display.png'
         if 'detected.png' in assets:result['detected_board_url']=f'/api/v1/sudoku/recognitions/{token}/assets/detected.png'
         j.write(folder/'snapshot.json',{'response':result,'assets':asset_hashes})
