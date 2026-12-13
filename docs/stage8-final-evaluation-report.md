@@ -4,7 +4,9 @@
 All reported inference was performed locally by the owner. This review read existing outputs,
 replayed deterministic crop/decision calculations and verified stored solutions; it did not
 rerun Detector, SVM, EasyOCR or Solver searches. No model selection, tuning or post-Test repair
-was performed. Original campaign evidence remains unchanged.
+was performed. Original campaign evidence remains unchanged. This publication includes the report and
+aggregate figures. The detailed CSVs, source photos and visual QA files named below
+remain in the research archive.
 
 ## Principal finding
 
@@ -156,8 +158,8 @@ all extra warnings on correct cells. Absence of a flag is not an accuracy guaran
 ![Error distribution](../artifacts/stage8-final-review/figures/04-error-distribution.png)
 
 Confusion matrices retain the unavailable column; exact counts are in
-[confusion-counts.csv](../artifacts/stage8-final-review/confusion-counts.csv), with class
-TP/FP/FN/recall/F1 in [per-class.csv](../artifacts/stage8-final-review/per-class.csv).
+`confusion-counts.csv`, with class
+TP/FP/FN/recall/F1 in `per-class.csv`.
 
 ![Final Ink-OCR confusion](../artifacts/stage8-final-review/figures/02-confusion-ink_ocr.png)
 
@@ -300,7 +302,7 @@ time were not measured or simulated in Stage8.
 
 
 All populated preregistered severity bins also have 100% cell and exact-board accuracy in
-both branches; bin-specific counts are in [synthetic-strata.csv](../artifacts/stage8-final-review/synthetic-strata.csv).
+both branches; bin-specific counts are in `synthetic-strata.csv`.
 Bins may overlap across parameters and must not be summed as independent samples. Registered
 cutpoints are absolute rotation1/2degrees, blur1/3 and2/3px, noise1/255 and2/255, JPEG80/90,
 brightness deviation.05/.10, gradient.05/.10 and composite.483333/.616667. Higher JPEG quality
@@ -346,14 +348,9 @@ still affect digit crops. It is not defensible to assign every error to geometry
 Oracle error to the digit classifier. The numeric error ledger includes all known discrepancies
 and unavailable cells; weak cases are not removed.
 
-Visual evidence: [all40 input contacts](../artifacts/stage8-final-v1/icosys-test/qa/contact-01.png),
-[returned-board overlays](../artifacts/stage8-final-review/visual-review/detected-01.png),
-[image211](../artifacts/stage8-final-v1/icosys-test/qa/ico-image211.png),
-[image208](../artifacts/stage8-final-v1/icosys-test/qa/ico-image208.png),
-[image1088](../artifacts/stage8-final-v1/icosys-test/qa/ico-image1088.png),
-[orientation illustration](../artifacts/stage8-final-review/visual-review/orientation-1041.png).
-See `visual-review.json` for exact inspection scope. Source images/evidence remain local;
-this review does not grant redistribution rights.
+The archived visual evidence includes a contact sheet of all 40 inputs, returned-board
+overlays, the image211, image208 and image1088 cases, and the orientation illustration.
+The archived `visual-review.json` records the exact inspection scope.
 
 ## 9. Measured computation and resource scope
 
@@ -418,7 +415,7 @@ inputs; recognition/extraction use available inputs only; selective OCR cost dep
 Oracle phase time includes reference-crop work; Automatic complete phase includes decode,
 Detector and extraction. No offline-fusion-only time is advertised as real system latency.
 All stored timing summaries, including model access and branch phase totals, are exported in
-[timing-summary.csv](../artifacts/stage8-final-review/timing-summary.csv).
+`timing-summary.csv`.
 
 
 | Panel | Logical EasyOCR queries | Actual calls | Reused calls |

@@ -182,4 +182,4 @@ Faint borders, moiré, curved paper and wrong contour proposals remain challengi
 
 - SudokuVision data and font sources are recorded in [publication and source attribution](docs/checkpoint-publication-notices.md).
 - Wicht and Hennebert's iCoSys Sudoku Dataset V2 is used in the historical evaluation under the provenance and attribution recorded in [the official Stage 8 report](docs/stage8-final-evaluation-report.md).
-- The implementation uses OpenCV for projective geometry, scikit-image for HOG, scikit-learn's LinearSVC and EasyOCR for its selective backup stage. [Third-party notices](THIRD_PARTY/NOTICES.md)
+- The implementation uses OpenCV for projective geometry, scikit-image for HOG, scikit-learn's LinearSVC and EasyOCR for its selective backup stage. [Project license](LICENSE) · [Third-party notices](THIRD_PARTY/NOTICES.md)
